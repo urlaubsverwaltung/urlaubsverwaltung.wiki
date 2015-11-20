@@ -29,8 +29,6 @@ Ein Benutzer mit der Berechtigung "inaktiv" hat keinen Zugang mehr zur Urlaubsve
 
 ## Fragen zu Urlaub
 
-### 
-
 ### Wer genehmigt Urlaub?
 
 Der Urlaub kann entweder vom Abteilungsleiter des Mitarbeiters oder von globalen Chefs genehmigt werden.
@@ -79,5 +77,20 @@ Hat ein Benutzer diese Rolle erhalten, ist er nun theoretisch in der Lage tatsä
 
 In der Menüleiste gibt es einen Punkt "Einstellungen". Hier kann man den Mail Server etc. konfigurieren.
 
-### Welche E-Mails werden 
+### Wie kann ich den E-Mail-Versand für bestimmte Benutzer deaktivieren?
+
+## Fragen zu Krankmeldungen
+
+### Was passiert, wenn eine Krankmeldung in einem Urlaubszeitraum angelegt wird?
+
+Wenn eine Krankmeldung innerhalb eines gebuchten Urlaubs angelegt wird, wird momentan der Urlaub für die Krankheitstage nicht automatisch storniert. Man muss den Urlaub händisch stornieren und anschließend die Krankmeldung anlegen.
+
+Beispiel: Max Mustermann hat Urlaub vom 23.11. - 27.11. und war nun am 25.11. krank
+
+Vorgehen:
+* Man storniert den kompletten Urlaubsantrag (23.11. - 27.11.)
+* Man legt eine Krankmeldung für den 25.11. an
+* Man legt Urlaub für 23.11. - 24.11. plus für den 26.11. - 27.11. an
+
+
 
