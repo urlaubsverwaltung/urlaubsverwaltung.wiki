@@ -5,6 +5,7 @@ Hier soll es Raum geben für Fragen zur Benutzung der Urlaubsverwaltung.
 ### Wo kann ich neue Benutzer anlegen?
 
 In der Menüleiste gibt es einen Punkt "Benutzer". Hier können neue Benutzer erstellt werden.
+Hier werden sowohl die Stammdaten (Name etc.) des Benutzers gepflegt, als auch sein Urlaubsanspruch und seine Arbeitszeit.
 
 ### Was bedeutet die Berechtigung "Benutzer"?
 
@@ -27,6 +28,8 @@ Ein Benutzer mit der Berechtigung "Office" darf Einstellungen zur Anwendung vorn
 Ein Benutzer mit der Berechtigung "inaktiv" hat keinen Zugang mehr zur Urlaubsverwaltung, d.h. er kann sich nicht mehr einloggen. Die Daten des Benutzers bleiben allerdings aus Archivierungszwecken bestehen.
 
 ## Fragen zu Urlaub
+
+### 
 
 ### Wer genehmigt Urlaub?
 
