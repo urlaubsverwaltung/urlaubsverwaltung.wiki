@@ -1,4 +1,4 @@
-Hier soll es Raum geben für Fragen, die bei der Benutzung der Urlaubsverwaltung aufkommen können. Der Fragenkatalog erhebt keinen Anspruch auf Vollständigkeit.
+Hier soll es Raum geben für Fragen, die bei der Benutzung der Urlaubsverwaltung aufkommen können. Der Fragenkatalog erhebt keinen Anspruch auf Vollständigkeit und befindet sich im ständigen Wachstum und in Veränderung.
 
 ## Fragen zu Benutzern
 
