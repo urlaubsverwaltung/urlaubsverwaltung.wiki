@@ -1,5 +1,12 @@
 Hier soll es Raum geben für Fragen zur Benutzung der Urlaubsverwaltung.
 
+## Fragen zu Feiertagen
+
+### Wie kann ich die geltenden Feiertage für die Urlaubsverwaltung konfigurieren?
+
+In der Menüleiste gibt es einen Punkt "Einstellungen". Hier kann das Bundesland ausgewählt werden, dessen geltende Feiertage beim Beantragen von Urlaub als 0 Arbeitstage gezählt werden.
+Außerdem kann konfiguriert werden, wie Heiligabend und Silvester behandelt werden: gelten diese als gar kein Arbeitstag, als halber Arbeitstag oder als voller Arbeitstag?      
+
 ## Fragen zu Abteilungen
 
 ### Wie werden Abteilungen Mitarbeiter zugeordnet?
