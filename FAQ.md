@@ -1,4 +1,4 @@
-Hier soll es Raum geben für Fragen zur Benutzung der Urlaubsverwaltung.
+Hier soll es Raum geben für Fragen, die bei der Benutzung der Urlaubsverwaltung aufkommen können. Der Fragenkatalog erhebt keinen Anspruch auf Vollständigkeit.
 
 ## Fragen zu Benutzern
 
@@ -75,9 +75,12 @@ Hat ein Benutzer diese Rolle erhalten, ist er nun theoretisch in der Lage tatsä
 
 ### Wo konfiguriere ich den E-Mail-Versand?
 
-In der Menüleiste gibt es einen Punkt "Einstellungen". Hier kann man den Mail Server etc. konfigurieren.
+In der Menüleiste gibt es einen Punkt "Einstellungen". Hier kann man konfigurieren, ob der E-Mail-Versand überhaupt aktiv sein soll und ferner wie Mail Server und andere Konfigurationen lauten.
 
 ### Wie kann ich den E-Mail-Versand für bestimmte Benutzer deaktivieren?
+
+In der Menüleiste gibt es einen Punkt "Benutzer". Dort kann man einzelne Benutzer bearbeiten. Bei der Zuordnung von Berechtigungen hat man zusätzlich die Möglichkeit auszuwählen, ob die E-Mail-Benachrichtigung zur jeweiligen Rolle aktiv oder nicht aktiv sein soll. Die E-Mail-Benachrichtigung, die man erhält, wenn der eigene Urlaubsantrag genehmigt/abgelehnt/storniert wurde, kann man nicht deaktivieren.
+
 
 ## Fragen zu Krankmeldungen
 
