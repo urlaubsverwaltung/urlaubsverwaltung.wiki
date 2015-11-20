@@ -1,5 +1,15 @@
 Hier soll es Raum geben für Fragen zur Benutzung der Urlaubsverwaltung.
 
+## Fragen zu Urlaub
+
+### Wer genehmigt Urlaub?
+
+Der Urlaub kann entweder vom Abteilungsleiter des Mitarbeiters oder vom globalen Chef genehmigt werden.
+
+### Wird der im Urlaubsantrag ausgewählte Vertreter informiert?
+
+Der Vertreter erhält eine Mitteilung per E-Mail, vorausgesetzt der E-Mail-Versand ist unter dem Menüpunkt „Einstellungen“ aktiviert und korrekt konfiguriert.
+
 ## Fragen zu Feiertagen
 
 ### Wie kann ich die geltenden Feiertage für die Urlaubsverwaltung konfigurieren?
