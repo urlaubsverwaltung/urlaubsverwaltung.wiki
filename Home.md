@@ -84,6 +84,23 @@ In der Menüleiste gibt es einen Punkt "Abteilungen". Hier kann man die bestehen
 Damit ein Mitarbeiter überhaupt Abteilungsleiter werden kann, muss er die entsprechende Rolle erhalten. In der Menüleiste gibt es einen Punkt "Benutzer". Hier können die Benutzer bearbeitet werden und neue Benutzer angelegt werden. Beim Anlegen/Bearbeiten eines Benutzers müssen auch die Rollen/Berechtigungen des Benutzers vergeben werden. Hier hat man auch die Auswahl "Abteilungsleiter".
 Hat ein Benutzer diese Rolle erhalten, ist er nun theoretisch in der Lage tatsächlich Abteilungsleiter zu werden. Nun geht man über die Menüleiste zu den "Abteilungen". Hier bearbeitet man eine bestehende Abteilung oder legt eine neue an. Beim Zuordnen der Mitarbeiter zu einer Abteilung hat man nun bei den Benutzern, die die Rolle "Abteilungsleiter" haben, die zusätzliche Auswahlmöglichkeit "ist Abteilungsleiter". Wählt man diese aus und speichert die Zuordnung ist der entsprechende Benutzer nun Abteilungsleiter der bearbeiteten Abteilung.
 
+## Fragen zur Exchange Anbindung
+
+### Welches Format muss der Benutzername haben?
+
+Der Exchange Benutzername wird ohne Domäne angegeben, z.B. "urlaub".
+
+### Muss der konfigurierte Kalender existieren?
+
+Bei der Synchronisierung wird überprüft, ob es bereits einen Kalender mit dem angegebenen Namen gibt. Wenn kein Kalender mit diesem Namen existiert, wird automatisch ein neuer angelegt.
+
+### Welche Exchange Berechtigungen benötigt der konfigurierte Benutzer?
+
+Der Benutzer muss
+* Kalender anlegen können
+* Termine im angegebenen Kalender anlegen können
+* beim Anlegen von Terminen die entsprechenden Benutzer einladen können (E-Mail-Adresse der Benutzer wird hierzu verwendet)
+
 ## Fragen zu E-Mails
 
 ### Wo konfiguriere ich den E-Mail-Versand?
