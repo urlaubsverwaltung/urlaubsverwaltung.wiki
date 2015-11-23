@@ -60,6 +60,19 @@ Wenn ein Urlaubsantrag abgelehnt wurde, erhält nur der betroffene Mitarbeiter e
 In der Menüleiste gibt es einen Punkt "Einstellungen". Hier kann das Bundesland ausgewählt werden, dessen geltende Feiertage beim Beantragen von Urlaub als 0 Arbeitstage gezählt werden.
 Außerdem kann konfiguriert werden, wie Heiligabend und Silvester behandelt werden: gelten diese als gar kein Arbeitstag, als halber Arbeitstag oder als voller Arbeitstag?      
 
+## Fragen zu Krankmeldungen
+
+### Was passiert, wenn eine Krankmeldung in einem Urlaubszeitraum angelegt wird?
+
+Wenn eine Krankmeldung innerhalb eines gebuchten Urlaubs angelegt wird, wird momentan der Urlaub für die Krankheitstage nicht automatisch storniert. Man muss den Urlaub händisch stornieren und anschließend die Krankmeldung anlegen.
+
+Beispiel: Max Mustermann hat Urlaub vom 23.11. - 27.11. und war nun am 25.11. krank
+
+Vorgehen:
+* Man storniert den kompletten Urlaubsantrag (23.11. - 27.11.)
+* Man legt eine Krankmeldung für den 25.11. an
+* Man legt Urlaub für 23.11. - 24.11. plus für den 26.11. - 27.11. an
+
 ## Fragen zu Abteilungen
 
 ### Wie werden Abteilungen Mitarbeiter zugeordnet?
@@ -81,19 +94,6 @@ In der Menüleiste gibt es einen Punkt "Einstellungen". Hier kann man konfigurie
 
 In der Menüleiste gibt es einen Punkt "Benutzer". Dort kann man einzelne Benutzer bearbeiten. Bei der Zuordnung von Berechtigungen hat man zusätzlich die Möglichkeit auszuwählen, ob die E-Mail-Benachrichtigung zur jeweiligen Rolle aktiv oder nicht aktiv sein soll. Die E-Mail-Benachrichtigung, die man erhält, wenn der eigene Urlaubsantrag genehmigt/abgelehnt/storniert wurde, kann man nicht deaktivieren.
 
-
-## Fragen zu Krankmeldungen
-
-### Was passiert, wenn eine Krankmeldung in einem Urlaubszeitraum angelegt wird?
-
-Wenn eine Krankmeldung innerhalb eines gebuchten Urlaubs angelegt wird, wird momentan der Urlaub für die Krankheitstage nicht automatisch storniert. Man muss den Urlaub händisch stornieren und anschließend die Krankmeldung anlegen.
-
-Beispiel: Max Mustermann hat Urlaub vom 23.11. - 27.11. und war nun am 25.11. krank
-
-Vorgehen:
-* Man storniert den kompletten Urlaubsantrag (23.11. - 27.11.)
-* Man legt eine Krankmeldung für den 25.11. an
-* Man legt Urlaub für 23.11. - 24.11. plus für den 26.11. - 27.11. an
 
 
 
