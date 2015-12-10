@@ -99,20 +99,20 @@ Hat ein Benutzer diese Rolle erhalten, ist er nun theoretisch in der Lage tatsä
 
 ## Fragen zur Exchange Anbindung
 
-### Welches Format muss der Benutzername haben?
+### Welche Bedingungen muss der Exchange Benutzer erfüllen?
 
-Der Exchange Benutzername wird ohne Domäne angegeben, z.B. "urlaub".
+Es wird die E-Mail-Adresse und das Passwort des Exchange Benutzers angegeben, der automatisch Termine anlegen soll.
+Für diese Zugangsdaten muss der Autodiscoverdienst funktionieren - am Besten dies vorher separat testen.
+
+Außerdem muss der Benutzer über folgende Berechtigungen verfügen:
+* Kalender anlegen können
+* Termine im angegebenen Kalender anlegen können
+* beim Anlegen von Terminen die entsprechenden Benutzer einladen können (E-Mail-Adresse der Benutzer wird hierzu verwendet)
+
 
 ### Muss der konfigurierte Kalender existieren?
 
 Bei der Synchronisierung wird überprüft, ob es bereits einen Kalender mit dem angegebenen Namen gibt. Wenn kein Kalender mit diesem Namen existiert, wird automatisch ein neuer angelegt.
-
-### Welche Exchange Berechtigungen benötigt der konfigurierte Benutzer?
-
-Der Benutzer muss
-* Kalender anlegen können
-* Termine im angegebenen Kalender anlegen können
-* beim Anlegen von Terminen die entsprechenden Benutzer einladen können (E-Mail-Adresse der Benutzer wird hierzu verwendet)
 
 ## Fragen zu E-Mails
 
