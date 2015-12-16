@@ -86,6 +86,14 @@ Vorgehen:
 * Man legt eine Krankmeldung für den 25.11. an
 * Man legt Urlaub für 23.11. - 24.11. plus für den 26.11. - 27.11. an
 
+## Fragen zu Überstunden
+
+### Kann ich die Überstundenfunktion deaktivieren?
+
+Jein. Unter dem Menüpunkt "Einstellungen" beim Tab "Arbeitszeiten" kann die maximal mögliche Überstundenanzahl konfiguriert werden. Auf dem Überstundenkonto eines Mitarbeiters können sich nicht mehr Überstunden befinden als die hier konfigurierte Stundenzahl. Beim Anlegen eines Überstundeneintrags wird validiert, ob der Eintrag die maximalen Überstunden überschreiten würde. Ist dies der Fall, kann der Eintrag nicht angelegt werden.
+
+Um die Überstundenfunktion zu deaktivieren, kann die maximale Überstundenanzahl auf 0 gesetzt werden. Dies hat zur Folge, dass **gar keine** Überstundeneinträge angelegt werden können. Außerdem wird die Überstundenübersicht auf der persönlichen Übersichtsseite ausgeblendet.
+
 ## Fragen zu Abteilungen
 
 ### Wie werden Abteilungen Mitarbeiter zugeordnet?
