@@ -132,6 +132,8 @@ In der Menüleiste gibt es einen Punkt "Einstellungen". Hier kann man konfigurie
 
 In der Menüleiste gibt es einen Punkt "Benutzer". Dort kann man einzelne Benutzer bearbeiten. Bei der Zuordnung von Berechtigungen hat man zusätzlich die Möglichkeit auszuwählen, ob die E-Mail-Benachrichtigung zur jeweiligen Rolle aktiv oder nicht aktiv sein soll. Die E-Mail-Benachrichtigung, die man erhält, wenn der eigene Urlaubsantrag genehmigt/abgelehnt/storniert wurde, kann man nicht deaktivieren.
 
+## Fragen zum Drucken
 
+### Wie konfiguriere ich Ausdrucke
 
 
