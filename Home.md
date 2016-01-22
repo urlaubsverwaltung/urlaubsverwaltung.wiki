@@ -48,7 +48,9 @@ Anschließend sollte der Benutzer in der Lage sein, Urlaub zu beantragen.
 Im Formular zum Editieren von Benutzern gibt es einen Unterpunkt "Urlaubsanspruch". Die angezeigte Jahreszahl stellt
 standardmäßig das aktuelle Jahr dar. Man kann aber auf die Jahreszahl klicken, um ein anderes Jahr auszuwählen.
 So kann man bspw. das nächste Jahr auswählen, um den Urlaubsanspruch für das nächste Jahr einzutragen.
-("Speichern" drücken nicht vergessen) Das manuelle Eintragen des Urlaubsanspruchs für das nächste Jahr ist aber nur
+("Speichern" drücken nicht vergessen)
+
+Das manuelle Eintragen des Urlaubsanspruchs für das nächste Jahr ist aber nur
 dann notwendig, wenn der Urlaubsanspruch für das nächste Jahr sich vom diesjährigen unterscheidet. Ansonsten hat der
 Benutzer im nächsten Jahr einfach den gleichen Urlaubsanspruch, den er im aktuellen Jahr hat.
 
