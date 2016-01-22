@@ -142,7 +142,7 @@ Manche Seiten der Urlaubsverwaltung haben sehr viel horizontalen Inhalt, können
 
 ![Seite einrichten](http://github.com/synyx/urlaubsverwaltung/wiki/img/Seite_einrichten.png)
 
-Man kann sich auch eine Druckvorschau anzeigen lassen, wenn man statt über den "Drucken" Button über die normale Druckfunktion des Browsers druckt. Dann sieht man auch das jeweilige Verhalten im Quer- und Hochformat, vgl. [Beispiel Screenshot](http://github.com/synyx/urlaubsverwaltung/wiki/img/Seite_einrichten.png)
+Man kann sich auch eine Druckvorschau anzeigen lassen, wenn man statt über den "Drucken" Button über die normale Druckfunktion des Browsers druckt. Dann sieht man auch das jeweilige Verhalten im Quer- und Hochformat, vgl. [Beispiel Screenshot](http://github.com/synyx/urlaubsverwaltung/wiki/img/Druckvorschau.png)
 
 
 
