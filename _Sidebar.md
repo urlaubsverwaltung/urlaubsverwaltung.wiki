@@ -6,3 +6,4 @@
 * [Fragen zu Abteilungen](#fragen-zu-abteilungen)
 * [Fragen zur Exchange Anbindung](#fragen-zur-exchange-anbindung)
 * [Fragen zu E-Mails](#wo-konfiguriere-ich-den-e-mail-versand)
+* [Fragen zum Drucken](#wie-konfiguriere-ich-ausdrucke)
