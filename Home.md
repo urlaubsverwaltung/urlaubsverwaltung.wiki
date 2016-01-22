@@ -52,6 +52,8 @@ So kann man bspw. das nächste Jahr auswählen, um den Urlaubsanspruch für das 
 dann notwendig, wenn der Urlaubsanspruch für das nächste Jahr sich vom diesjährigen unterscheidet. Ansonsten hat der
 Benutzer im nächsten Jahr einfach den gleichen Urlaubsanspruch, den er im aktuellen Jahr hat.
 
+![Urlaubsanspruch bearbeiten](https://raw.githubusercontent.com/wiki/synyx/urlaubsverwaltung/img/Holiday_next_year.png)
+
 ### Muss ich den Resturlaub der Benutzer manuell eintragen.
 
 Nein. Zum Anfang eines neuen Jahres (nachts am 1. Januar) läuft automatisch ein Prozess, der den Resturlaub für das
