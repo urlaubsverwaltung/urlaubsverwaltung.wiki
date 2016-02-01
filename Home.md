@@ -25,6 +25,10 @@ Abteilung(en).
 Ein Benutzer mit der Berechtigung "Chef" darf die Urlaubsanträge aller Benutzer einsehen, genehmigen und ablehnen.
 Er darf allerdings nur seine eigenen Krankmeldungen einsehen, nicht die der anderen Benutzer.
 
+### Was bedeutet die Berechtigung "Freigabe Verantwortlicher"?
+
+Beim zweistufigen Genehmigungsprozess erfolgt die endgültige Freigabe von Urlaubsanträgen erfolgt durch einen Benutzer mit der Rolle "Freigabe Verantwortlicher".
+
 ### Was bedeutet die Berechtigung "Office"?
 
 Ein Benutzer mit der Berechtigung "Office" darf Einstellungen zur Anwendung vornehmen, Benutzer verwalten, Urlaub für
@@ -75,21 +79,27 @@ Der Vertreter erhält eine Mitteilung per E-Mail, vorausgesetzt der E-Mail-Versa
 
 ### Wer wird informiert, wenn ein Urlaubsantrag gestellt wurde?
 
-Wenn ein Urlaubsantrag gestellt wurde, erhalten sowohl Abteilungsleiter des Mitarbeiters als auch globale Chefs eine
-E-Mail-Benachrichtigung.
+Wenn ein Urlaubsantrag gestellt wurde, erhalten sowohl Abteilungsleiter des Mitarbeiters als auch globale Chefs eine E-Mail-Benachrichtigung.
 
 Voraussetzung: Der E-Mail-Versand ist unter dem Menüpunkt "Einstellungen" aktiviert und korrekt konfiguriert.
 
 ### Wer wird informiert, wenn ein Urlaubsantrag genehmigt wurde?
 
-Wenn ein Urlaubsantrag genehmigt wurde, erhalten sowohl der betroffene Mitarbeiter als auch die Office Nutzer eine
-E-Mail-Benachrichtigung.
+Wenn ein Urlaubsantrag genehmigt wurde, erhalten sowohl der betroffene Mitarbeiter als auch die Office Nutzer eine E-Mail-Benachrichtigung.
 
 Voraussetzung: Der E-Mail-Versand ist unter dem Menüpunkt "Einstellungen" aktiviert und korrekt konfiguriert.
 
 ### Wer wird informiert, wenn ein Urlaubsantrag abgelehnt wurde?
 
 Wenn ein Urlaubsantrag abgelehnt wurde, erhält nur der betroffene Mitarbeiter eine E-Mail.
+
+### Wie funktioniert der zweistufige Genehmigungsprozess von Urlaubsabträgen?
+
+Der einfache Genehmigungsprozess für Urlaubsanträge sieht vor, dass Urlaubsanträge von einem Abteilungsleiter oder Chef genehmigt werden.
+
+Beim zweistufigen Genehmigungsprozess wäre der Urlaubsantrag nach der Genehmigung durch den zuständigen Abteilungsleiter nur vorläufig genehmigt. Die endgültige Freigabe erfolgt durch einen Benutzer mit der Rolle 'Freigabe Verantwortlicher'.
+
+Voraussetzungen: Wie beim Abteilungsleiter muss der Freigabe Verantwortliche der Abteilung zugeordnet sein, für deren Mitarbeiter er zuständig ist. Des Weiteren muss der zweistufige Genehmigungsprozess für die einzelnen Abteilungen aktiviert werden. So lassen sich beide Workflows für jeweils verschiedene Abteilungen nutzen.
 
 ## Fragen zu Feiertagen
 
