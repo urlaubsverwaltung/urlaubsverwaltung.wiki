@@ -79,13 +79,13 @@ Der Vertreter erhält eine Mitteilung per E-Mail, vorausgesetzt der E-Mail-Versa
 
 ### Wer wird informiert, wenn ein Urlaubsantrag gestellt wurde?
 
-Wenn ein Urlaubsantrag gestellt wurde, erhalten sowohl Abteilungsleiter des Mitarbeiters als auch globale Chefs eine E-Mail-Benachrichtigung. (vorausgesetzt bei diesen Personen ist Benachrichtigung per E-Mail aktiviert)
+Wenn ein Urlaubsantrag gestellt wurde, erhalten sowohl Abteilungsleiter des Mitarbeiters als auch globale Chefs eine E-Mail-Benachrichtigung. (vorausgesetzt bei diesen Personen ist die entsprechende E-Mail-Benachrichtigung aktiviert)
 
 Voraussetzung: Der E-Mail-Versand ist unter dem Menüpunkt "Einstellungen" aktiviert und korrekt konfiguriert.
 
 ### Wer wird informiert, wenn ein Urlaubsantrag genehmigt wurde?
 
-Wenn ein Urlaubsantrag genehmigt wurde, erhalten sowohl der betroffene Mitarbeiter als auch die Office Nutzer eine E-Mail-Benachrichtigung. (vorausgesetzt beim Office ist Benachrichtigung per E-Mail aktiviert)
+Wenn ein Urlaubsantrag genehmigt wurde, erhalten sowohl der betroffene Mitarbeiter als auch die Office Nutzer eine E-Mail-Benachrichtigung. (vorausgesetzt beim Office ist entsprechende E-Mail-Benachrichtigung aktiviert)
 
 Voraussetzung: Der E-Mail-Versand ist unter dem Menüpunkt "Einstellungen" aktiviert und korrekt konfiguriert.
 
@@ -128,14 +128,16 @@ Vorgehen:
 
 ### Kann ich die Überstundenfunktion deaktivieren?
 
-Jein. Unter dem Menüpunkt "Einstellungen" beim Tab "Arbeitszeiten" kann die maximal mögliche Überstundenanzahl
-konfiguriert werden. Auf dem Überstundenkonto eines Mitarbeiters können sich nicht mehr Überstunden befinden als die
-hier konfigurierte Stundenzahl. Beim Anlegen eines Überstundeneintrags wird validiert, ob der Eintrag die maximalen
-Überstunden überschreiten würde. Ist dies der Fall, kann der Eintrag nicht angelegt werden.
+Jein. Unter dem Menüpunkt "Einstellungen" beim Tab "Arbeitszeiten" kann die Überstundenfunktion deaktiviert werden.
+Dies hat zur Folge, dass keine Überstundeneinträge angelegt werden können. Außerdem wird die Überstundenübersicht auf der persönlichen Übersichtsseite ausgeblendet.
 
-Um die Überstundenfunktion zu deaktivieren, kann die maximale Überstundenanzahl auf 0 gesetzt werden. Dies hat zur
-Folge, dass **gar keine** Überstundeneinträge angelegt werden können. Außerdem wird die Überstundenübersicht auf der
-persönlichen Übersichtsseite ausgeblendet.
+Sollte die Überstundenfunktion in der Vergangenheit genutzt worden sein und wird nachträglich deaktiviert, so hat dies keine Auswirkung auf die bestehenden Überstundeneinträge; diese bleiben erhalten. Es können allerdings keine neuen Überstundeneinträge angelegt werden.
+
+### Wer wird informiert, wenn ein Überstundeneintrag angelegt wurde?
+
+Wenn ein Überstundeneintrag erstellt wurde oder ein bereits bestehender editiert wurde, erhalten die Benutzer, die die Rolle "Office" haben und bei denen die entsprechende E-Mail-Benachrichtigung aktiv ist, eine E-Mail.
+
+Voraussetzung: Der E-Mail-Versand ist unter dem Menüpunkt "Einstellungen" aktiviert und korrekt konfiguriert.
 
 ## Fragen zu Abteilungen
 
