@@ -79,13 +79,13 @@ Der Vertreter erhält eine Mitteilung per E-Mail, vorausgesetzt der E-Mail-Versa
 
 ### Wer wird informiert, wenn ein Urlaubsantrag gestellt wurde?
 
-Wenn ein Urlaubsantrag gestellt wurde, erhalten sowohl Abteilungsleiter des Mitarbeiters als auch globale Chefs eine E-Mail-Benachrichtigung.
+Wenn ein Urlaubsantrag gestellt wurde, erhalten sowohl Abteilungsleiter des Mitarbeiters als auch globale Chefs eine E-Mail-Benachrichtigung. (vorausgesetzt bei diesen Personen ist Benachrichtigung per E-Mail aktiviert)
 
 Voraussetzung: Der E-Mail-Versand ist unter dem Menüpunkt "Einstellungen" aktiviert und korrekt konfiguriert.
 
 ### Wer wird informiert, wenn ein Urlaubsantrag genehmigt wurde?
 
-Wenn ein Urlaubsantrag genehmigt wurde, erhalten sowohl der betroffene Mitarbeiter als auch die Office Nutzer eine E-Mail-Benachrichtigung.
+Wenn ein Urlaubsantrag genehmigt wurde, erhalten sowohl der betroffene Mitarbeiter als auch die Office Nutzer eine E-Mail-Benachrichtigung. (vorausgesetzt beim Office ist Benachrichtigung per E-Mail aktiviert)
 
 Voraussetzung: Der E-Mail-Versand ist unter dem Menüpunkt "Einstellungen" aktiviert und korrekt konfiguriert.
 
