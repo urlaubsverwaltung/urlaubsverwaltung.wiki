@@ -119,7 +119,7 @@ Mitarbeiter zu der Abteilung zugeordnet werden.
 
 ### Wie werden den Abteilungen Abteilungsleiter zugeordnet?
 
-Damit ein Mitarbeiter überhaupt Abteilungsleiter werden kann, muss er die entsprechende Rolle erhalten. In der
+Damit ein Mitarbeiter überhaupt Abteilungsleiter werden kann, muss er die entsprechende Berechtigung erhalten. In der
 Menüleiste gibt es einen Punkt "Benutzer". Hier können die Benutzer bearbeitet werden und neue Benutzer angelegt
 werden. Beim Anlegen/Bearbeiten eines Benutzers müssen auch die Berechtigungen des Benutzers vergeben werden.
 Hat ein Benutzer die Berechtigung, die Urlaubsanträge seiner Abteilungen zu verwalten, ist er nun theoretisch in der
