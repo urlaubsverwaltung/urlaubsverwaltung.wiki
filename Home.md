@@ -9,36 +9,6 @@ In der Menüleiste gibt es einen Punkt "Benutzer". Hier können neue Benutzer er
 Hier werden sowohl die Stammdaten (Name etc.) des Benutzers gepflegt, als auch sein Urlaubsanspruch und seine
 Arbeitszeit.
 
-### Was bedeutet die Berechtigung "Benutzer"?
-
-Ein Benutzer, der nur die Berechtigung "Benutzer" hat, darf Urlaub für sich selbst beantragen und sieht seinen
-bisherigen Urlaub und seine eingetragenen Krankmeldungen.
-
-### Was bedeutet die Berechtigung "Abteilungsleiter"?
-
-Ein Benutzer mit der Berechtigung "Abteilungsleiter" darf die Urlaubsanträge der Benutzer seiner Abteilung(en) einsehen,
-genehmigen und ablehnen. Er darf allerdings nur seine eigenen Krankmeldungen einsehen, nicht die der Benutzer seiner
-Abteilung(en).
-
-### Was bedeutet die Berechtigung "Chef"?
-
-Ein Benutzer mit der Berechtigung "Chef" darf die Urlaubsanträge aller Benutzer einsehen, genehmigen und ablehnen.
-Er darf allerdings nur seine eigenen Krankmeldungen einsehen, nicht die der anderen Benutzer.
-
-### Was bedeutet die Berechtigung "Freigabe Verantwortlicher"?
-
-Beim zweistufigen Genehmigungsprozess erfolgt die endgültige Freigabe von Urlaubsanträgen erfolgt durch einen Benutzer mit der Rolle "Freigabe Verantwortlicher".
-
-### Was bedeutet die Berechtigung "Office"?
-
-Ein Benutzer mit der Berechtigung "Office" darf Einstellungen zur Anwendung vornehmen, Benutzer verwalten, Urlaub für
-alle Benutzer einsehen/beantragen/stornieren und außerdem die Krankmeldungen aller Benutzer einsehen und pflegen.
-
-### Was bedeutet die Berechtigung "inaktiv"?
-
-Ein Benutzer mit der Berechtigung "inaktiv" hat keinen Zugang mehr zur Urlaubsverwaltung, d.h. er kann sich nicht mehr
-einloggen. Die Daten des Benutzers bleiben allerdings aus Archivierungszwecken bestehen.
-
 ### Wieso kann ein Benutzer keinen Urlaub beantragen?
 
 Damit ein Benutzer Urlaub beantragen kann, müssen seine Daten vollständig sein. Unter dem Menüpunkt "Benutzer" sieht man
