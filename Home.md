@@ -63,11 +63,11 @@ Voraussetzung: Der E-Mail-Versand ist unter dem Menüpunkt "Einstellungen" aktiv
 
 Wenn ein Urlaubsantrag abgelehnt wurde, erhält nur der betroffene Mitarbeiter eine E-Mail.
 
-### Wie funktioniert der zweistufige Genehmigungsprozess von Urlaubsabträgen?
+### Wie funktioniert der zweistufige Genehmigungsprozess von Urlaubsanträgen?
 
 Der einfache Genehmigungsprozess für Urlaubsanträge sieht vor, dass Urlaubsanträge von einem Abteilungsleiter oder Chef genehmigt werden.
 
-Beim zweistufigen Genehmigungsprozess wäre der Urlaubsantrag nach der Genehmigung durch den zuständigen Abteilungsleiter nur vorläufig genehmigt. Die endgültige Freigabe erfolgt durch einen Benutzer mit der Rolle 'Freigabe Verantwortlicher'.
+Beim zweistufigen Genehmigungsprozess wäre der Urlaubsantrag nach der Genehmigung durch den zuständigen Abteilungsleiter nur vorläufig genehmigt. Die endgültige Freigabe erfolgt durch einen Benutzer mit der Berechtigung zur Freigabe.
 
 Voraussetzungen: Wie beim Abteilungsleiter muss der Freigabe Verantwortliche der Abteilung zugeordnet sein, für deren Mitarbeiter er zuständig ist. Des Weiteren muss der zweistufige Genehmigungsprozess für die einzelnen Abteilungen aktiviert werden. So lassen sich beide Workflows für jeweils verschiedene Abteilungen nutzen.
 
@@ -105,7 +105,7 @@ Sollte die Überstundenfunktion in der Vergangenheit genutzt worden sein und wir
 
 ### Wer wird informiert, wenn ein Überstundeneintrag angelegt wurde?
 
-Wenn ein Überstundeneintrag erstellt wurde oder ein bereits bestehender editiert wurde, erhalten die Benutzer, die die Rolle "Office" haben und bei denen die entsprechende E-Mail-Benachrichtigung aktiv ist, eine E-Mail.
+Wenn ein Überstundeneintrag erstellt wurde oder ein bereits bestehender editiert wurde, erhalten die Benutzer, die die Office Berechtigung haben und bei denen die entsprechende E-Mail-Benachrichtigung aktiv ist, eine E-Mail.
 
 Voraussetzung: Der E-Mail-Versand ist unter dem Menüpunkt "Einstellungen" aktiviert und korrekt konfiguriert.
 
@@ -121,11 +121,10 @@ Mitarbeiter zu der Abteilung zugeordnet werden.
 
 Damit ein Mitarbeiter überhaupt Abteilungsleiter werden kann, muss er die entsprechende Rolle erhalten. In der
 Menüleiste gibt es einen Punkt "Benutzer". Hier können die Benutzer bearbeitet werden und neue Benutzer angelegt
-werden. Beim Anlegen/Bearbeiten eines Benutzers müssen auch die Rollen/Berechtigungen des Benutzers vergeben werden.
-Hier hat man auch die Auswahl "Abteilungsleiter". Hat ein Benutzer diese Rolle erhalten, ist er nun theoretisch in der
-Lage tatsächlich Abteilungsleiter zu werden. Nun geht man über die Menüleiste zu den "Abteilungen". Hier bearbeitet man
-eine bestehende Abteilung oder legt eine neue an. Beim Zuordnen der Mitarbeiter zu einer Abteilung hat man nun bei den
-Benutzern, die die Rolle "Abteilungsleiter" haben, die zusätzliche Auswahlmöglichkeit "ist Abteilungsleiter". Wählt man
+werden. Beim Anlegen/Bearbeiten eines Benutzers müssen auch die Berechtigungen des Benutzers vergeben werden.
+Hat ein Benutzer die Berechtigung, die Urlaubsanträge seiner Abteilungen zu verwalten, ist er nun theoretisch in der
+Lage tatsächlich Abteilungsleiter zu werden. Nun geht man über die Menüleiste zu den "Abteilungen". Hier bearbeitet man eine bestehende Abteilung oder legt eine neue an. Beim Zuordnen der Mitarbeiter zu einer Abteilung hat man nun bei den
+Benutzern, die die entsprechende Berechtigung haben, die zusätzliche Auswahlmöglichkeit "ist Abteilungsleiter". Wählt man
 diese aus und speichert die Zuordnung ist der entsprechende Benutzer nun Abteilungsleiter der bearbeiteten Abteilung.
 
 ## Fragen zur Exchange Anbindung
@@ -162,7 +161,7 @@ URL wird herangezogen, um die Links zusammen zu bauen, die in den E-Mails verwen
 ### Wie kann ich den E-Mail-Versand für bestimmte Benutzer deaktivieren?
 
 In der Menüleiste gibt es einen Punkt "Benutzer". Dort kann man einzelne Benutzer bearbeiten. Bei der Zuordnung von
-Berechtigungen hat man zusätzlich die Möglichkeit auszuwählen, ob die E-Mail-Benachrichtigung zur jeweiligen Rolle
+Berechtigungen hat man zusätzlich die Möglichkeit auszuwählen, ob die E-Mail-Benachrichtigung zur jeweiligen Berechtigung
 aktiv oder nicht aktiv sein soll. Die E-Mail-Benachrichtigung, die man erhält, wenn der eigene Urlaubsantrag
 genehmigt/abgelehnt/storniert wurde, kann man nicht deaktivieren.
 
