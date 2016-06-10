@@ -30,10 +30,12 @@ Benutzer im nächsten Jahr einfach den gleichen Urlaubsanspruch, den er im aktue
 
 ![Urlaubsanspruch bearbeiten](https://raw.githubusercontent.com/wiki/synyx/urlaubsverwaltung/img/Holiday_next_year.png)
 
-### Muss ich den Resturlaub der Benutzer manuell eintragen.
+### Muss ich den Resturlaub der Benutzer manuell eintragen?
 
 Nein. Zum Anfang eines neuen Jahres (nachts am 1. Januar) läuft automatisch ein Prozess, der den Resturlaub für das
 neue Jahr anhand des bis dato genommenen Urlaubs im alten Jahr berechnet.
+
+Wenn bereits Resturlaub für das nächste Jahr eingetragen wurde, wird dieser am 1. Januar automatisch überschrieben.
 
 
 ## Fragen zu Urlaub
@@ -79,6 +81,12 @@ In der Menüleiste gibt es einen Punkt "Einstellungen". Hier kann das Bundesland
 Feiertage beim Beantragen von Urlaub als 0 Arbeitstage gezählt werden. Außerdem kann konfiguriert werden, wie
 Heiligabend und Silvester behandelt werden: gelten diese als gar kein Arbeitstag, als halber Arbeitstag oder als voller
 Arbeitstag?
+
+### Kann ich für einen bestimmten Benutzer die geltenden Feiertage konfigurieren?
+
+Pro Benutzer kann beim Bearbeiten der Benutzerdaten ein Bundesland ausgewählt werden, wenn der Benutzer nicht
+dem systemweit eingestellten Bundesland zugehörig ist. Die Feiertage für den Benutzer werden dann anhand
+des benutzerspezifischen Bundeslands berechnet.
 
 ## Fragen zu Krankmeldungen
 
