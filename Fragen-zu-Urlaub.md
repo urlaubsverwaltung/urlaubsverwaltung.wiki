@@ -1,3 +1,7 @@
+### Workflow bei Urlaubsanträgen
+
+![Workflow bei Urlaubsanträgen](https://raw.githubusercontent.com/wiki/synyx/urlaubsverwaltung/workflow/Urlaub.png)
+
 ### Wer genehmigt Urlaub?
 
 Der Urlaub kann entweder vom Abteilungsleiter des Mitarbeiters oder von
