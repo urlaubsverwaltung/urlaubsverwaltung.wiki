@@ -1,6 +1,9 @@
 ### Workflow bei Urlaubsanträgen
 
 ![Workflow bei Urlaubsanträgen](https://raw.githubusercontent.com/wiki/synyx/urlaubsverwaltung/workflow/Urlaub.png)
+[Bild in voller Größe sehen](https://raw.githubusercontent.com/wiki/synyx/urlaubsverwaltung/workflow/Urlaub.png)
+
+
 
 ### Wer genehmigt Urlaub?
 
