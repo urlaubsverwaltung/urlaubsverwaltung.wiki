@@ -17,4 +17,4 @@ ist:
 Man kann sich auch eine Druckvorschau anzeigen lassen, wenn man statt über den
 "Drucken" Button über die normale Druckfunktion des Browsers druckt. Dann sieht
 man auch das jeweilige Verhalten im Quer- und Hochformat,
-vgl. [Beispiel Screenshot](http://raw.githubusercontent.com/wiki/synyx/urlaubsverwaltung/img/Druckvorschau.png)
+vgl. [Beispiel Screenshot](https://raw.githubusercontent.com/wiki/synyx/urlaubsverwaltung/img/Druckvorschau.png)
