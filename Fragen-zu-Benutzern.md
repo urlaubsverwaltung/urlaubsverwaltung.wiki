@@ -10,19 +10,19 @@ Arbeitszeit.
 Damit ein Benutzer Urlaub beantragen kann, müssen seine Daten vollständig sein.
 Unter dem Menüpunkt "Benutzer" sieht man eine Liste der Benutzer. Klickt man auf
 einen Benutzer (Klick auf ganze Zeile) gelangt man auf die Übersichtsseite des
-Benutzers. Klickt man auf die Editieren-Aktion (Stift-Icon) gelangt man auf das
-Formular zum Editieren des Benutzers. Hier können neben den Stammdaten auch
-Arbeitszeiten und Urlaubsanspruch für den Benutzer eingepflegt werden.
-Anschließend sollte der Benutzer in der Lage sein, Urlaub zu beantragen.
+Benutzers. Klickt man auf das Details-Icon) gelangt man auf die Übersicht der
+Daten des Benutzers. Hier können die einzelnen Benutzerdaten wie Stammdaten,
+Arbeitszeiten und Urlaubsanspruch durch Klick auf die Editieren-Aktion
+(Stift-Icon) gepflegt werden. Sobald der Benutzer über alle erforderlichen Daten
+verfügt, sollte er auch in der Lage sein, Urlaub zu beantragen.
 
 ### Wie kann ich den Urlaubsanspruch eines Benutzers für das nächste Jahr pflegen?
 
-Im Formular zum Editieren von Benutzern gibt es einen Unterpunkt
+Bei der Übersicht der Benutzerdaten (vgl. obige Frage) gibt es einen Unterpunkt
 "Urlaubsanspruch". Die angezeigte Jahreszahl stellt standardmäßig das aktuelle
 Jahr dar. Man kann aber auf die Jahreszahl klicken, um ein anderes Jahr
 auszuwählen. So kann man bspw. das nächste Jahr auswählen, um den
 Urlaubsanspruch für das nächste Jahr einzutragen.
-("Speichern" drücken nicht vergessen)
 
 Das manuelle Eintragen des Urlaubsanspruchs für das nächste Jahr ist aber nur
 dann notwendig, wenn der Urlaubsanspruch für das nächste Jahr sich vom
