@@ -46,6 +46,21 @@ Urlaubs im alten Jahr berechnet.
 Wenn bereits Resturlaub für das nächste Jahr eingetragen wurde, wird dieser
 am 1. Januar automatisch überschrieben.
 
+### Wie errechnet sich die Darstellung der verbleibenden Urlaubstage im Folgejahr?
+
+**Beispiel:**
+Wir haben gerade das Jahr 2016 und ich schaue mir die Urlaubstage in meiner
+persönlichen Übersicht für 2017 an.
+
+Die dargestellten Urlaubstage beziehen sich zu diesem Zeitpunkt noch nicht auf
+das vorherige Jahr (2016).
+Wenn zum jetzigen Zeitpunkt (2016) ein Benutzer 20 Urlaubstage für 2017 hat,
+werden auch 20 Urlaubstage für diesen Benutzer für 2017 in der persönlichen
+Übersicht angezeigt.
+
+Erst am 1. Januar werden die Resturlaubstage anhand der verbleibenden
+Urlaubstage vom Vorjahr berechnet.
+
 
 ## Fragen zu Urlaub
 
@@ -99,6 +114,27 @@ Abteilung zugeordnet sein, für deren Mitarbeiter er zuständig ist. Des Weitere
 muss der zweistufige Genehmigungsprozess für die einzelnen Abteilungen aktiviert
 werden. So lassen sich beide Workflows für jeweils verschiedene Abteilungen
 nutzen.
+
+### Wie kann ich die Art des Urlaubs bei einem Urlaubsantrag bearbeiten?
+
+Aktuell ist es noch nicht möglich, bestehende Urlaubsanträge zu bearbeiten.
+(offenes Issue #12)
+
+Um die Art des Urlaubs bei einem Urlaubsantrag zu bearbeiten, gibt es folgende
+Möglichkeiten:
+
+**Oberfläche**:
+Als privilegierter Benutzer den Urlaubsantrag stornieren und einen neuen
+Urlaubsantrag mit der korrekten Art des Urlaubs für den gleichen Zeitraum
+stellen.
+
+**Datenbank**:
+In der Datenbank der Urlaubsverwaltung in der Tabelle `Application` den
+entsprechenden Urlaubsantrag heraussuchen und den Wert im Feld `VacationType_id`
+anpassen auf die ID der gewünschten Urlaubsart, z.B. `3000` für `UNPAIDLEAVE`.
+Welche ID hier eingetragen werden muss, kann in der Tabelle `VacationType`
+nachgesehen werden.
+
 
 ## Fragen zu Feiertagen
 
