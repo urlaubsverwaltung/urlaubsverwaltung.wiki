@@ -1,9 +1,17 @@
-* [Fragen zu Benutzern](#fragen-zu-benutzern)
-* [Fragen zu Urlaub](#fragen-zu-urlaub)
-* [Fragen zu Feiertagen](#fragen-zu-feiertagen)
-* [Fragen zu Krankmeldungen](#fragen-zu-krankmeldungen)
-* [Fragen zu Überstunden](#fragen-zu-Überstunden)
-* [Fragen zu Abteilungen](#fragen-zu-abteilungen)
-* [Fragen zur Exchange Anbindung](#fragen-zur-exchange-anbindung)
-* [Fragen zu E-Mails](#wo-konfiguriere-ich-den-e-mail-versand)
-* [Fragen zum Drucken](#wie-konfiguriere-ich-ausdrucke)
+[Fragen zu Benutzern](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zu-Benutzern)
+
+[Fragen zu Urlaub](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zu-Urlaub)
+
+[Fragen zu Feiertagen](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zu-Feiertagen)
+
+[Fragen zu Krankmeldungen](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zu-Krankmeldungen)
+
+[Fragen zu Überstunden](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zu-%C3%9Cberstunden)
+
+[Fragen zu Abteilungen](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zu-Abteilungen)
+
+[Fragen zur Exchange Anbindung](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zur-Exchange-Anbindung)
+
+[Fragen zu E-Mails](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zu-E-Mails)
+
+[Fragen zum Drucken](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zum-Drucken)
