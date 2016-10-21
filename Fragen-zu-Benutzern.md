@@ -39,18 +39,3 @@ Urlaubs im alten Jahr berechnet.
 
 Wenn bereits Resturlaub für das nächste Jahr eingetragen wurde, wird dieser
 am 1. Januar automatisch überschrieben.
-
-### Wie errechnet sich die Darstellung der verbleibenden Urlaubstage im Folgejahr?
-
-**Beispiel:**
-Wir haben gerade das Jahr 2016 und ich schaue mir die Urlaubstage in meiner
-persönlichen Übersicht für 2017 an.
-
-Die dargestellten Urlaubstage beziehen sich zu diesem Zeitpunkt noch nicht auf
-das vorherige Jahr (2016).
-Wenn zum jetzigen Zeitpunkt (2016) ein Benutzer 20 Urlaubstage für 2017 hat,
-werden auch 20 Urlaubstage für diesen Benutzer für 2017 in der persönlichen
-Übersicht angezeigt.
-
-Erst am 1. Januar werden die Resturlaubstage anhand der verbleibenden
-Urlaubstage vom Vorjahr berechnet.
