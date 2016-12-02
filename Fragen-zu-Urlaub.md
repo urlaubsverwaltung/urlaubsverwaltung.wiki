@@ -75,3 +75,8 @@ entsprechenden Urlaubsantrag heraussuchen und den Wert im Feld `VacationType_id`
 anpassen auf die ID der gewünschten Urlaubsart, z.B. `3000` für `UNPAIDLEAVE`.
 Welche ID hier eingetragen werden muss, kann in der Tabelle `VacationType`
 nachgesehen werden.
+
+## Wie funktioniert der Übergang zwischen zwei Jahren?
+
+Der Urlaub der im bisherigen Jahr noch nicht genommen wurde wird in das folgende Jahr übernommen. Diese Übernahme passiert in den Standard-Einstellungen am 1.1. des Folgejahres um 05:00 Uhr.
+Der übernommene Resturlaub beinhaltet alle bis zum 31.12. nicht genommenen Urlaubstage. Dieser Resturlaub kann dann bis zum Ende des Monats März genommen werden.
