@@ -16,6 +16,8 @@ und befindet sich im ständigen Wachstum und in Veränderung.
 
 [Fragen zur Exchange Anbindung](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zur-Exchange-Anbindung)
 
+[Fragen zur Google Kalender Anbindung](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zur-Google-Kalender-Anbindung)
+
 [Fragen zu E-Mails](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zu-E-Mails)
 
 [Fragen zum Drucken](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zum-Drucken)
