@@ -1,3 +1,13 @@
+### Welcher Benutzer bekommt die Admin-Rechte bei Authentifikation mit LDAP/AD?
+
+Nach der erfolgreichen Installation der Urlaubsverwaltung bekommt der erste Benutzer, der sich einloggt, automatisch die Rolle
+> OFFICE: darf Einstellungen zur Anwendung vornehmen, die Daten aller Mitarbeiter verwalten, Urlaub für alle Mitarbeiter beantragen/stornieren und Krankmeldungen pflegen
+
+Dies liegt daran, dass der erste Benutzer, der sich einloggt, normalerweise derjenige ist, der globale Einstellungen wie den E-Mail Versand in der Anwendung konfiguriert. Weitere privilegierte Rollen, wie z.B. BOSS, müssen von diesem Benutzer vergeben werden.
+
+Es ist geplant, das aktuelle Berechtigungskonzept feingranularer zu gestalten:<br/>
+https://github.com/synyx/urlaubsverwaltung/issues/467
+
 ### Wo kann ich neue Benutzer anlegen?
 
 In der Menüleiste gibt es einen Punkt "Benutzer". Hier können neue Benutzer
