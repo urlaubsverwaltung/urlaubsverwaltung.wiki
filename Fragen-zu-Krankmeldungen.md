@@ -1,10 +1,10 @@
-### Workflow bei Krankmeldungen
+## Workflow bei Krankmeldungen
 
 ![Workflow bei Krankmeldungen](https://raw.githubusercontent.com/wiki/synyx/urlaubsverwaltung/workflow/Krankmeldung.png)
 [Bild in voller Größe sehen](https://raw.githubusercontent.com/wiki/synyx/urlaubsverwaltung/workflow/Krankmeldung.png)
 
 
-### Was passiert, wenn eine Krankmeldung in einem Urlaubszeitraum angelegt wird?
+## Was passiert, wenn eine Krankmeldung in einem Urlaubszeitraum angelegt wird?
 
 Wenn eine Krankmeldung innerhalb eines gebuchten Urlaubs angelegt wird, wird
 momentan der Urlaub für die Krankheitstage nicht automatisch storniert. Man muss
