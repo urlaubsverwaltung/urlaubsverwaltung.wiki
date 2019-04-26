@@ -1,4 +1,4 @@
-### Kann ich die Überstundenfunktion deaktivieren?
+## Kann ich die Überstundenfunktion deaktivieren?
 
 Jein. Unter dem Menüpunkt "Einstellungen" beim Tab "Arbeitszeiten" kann die
 Überstundenfunktion deaktiviert werden. Dies hat zur Folge, dass keine
@@ -10,7 +10,7 @@ nachträglich deaktiviert, so hat dies keine Auswirkung auf die bestehenden
 Überstundeneinträge; diese bleiben erhalten. Es können allerdings keine neuen
 Überstundeneinträge angelegt werden.
 
-### Wer wird informiert, wenn ein Überstundeneintrag angelegt wurde?
+## Wer wird informiert, wenn ein Überstundeneintrag angelegt wurde?
 
 Wenn ein Überstundeneintrag erstellt wurde oder ein bereits bestehender editiert
 wurde, erhalten die Benutzer, die die Office Berechtigung haben und bei denen
