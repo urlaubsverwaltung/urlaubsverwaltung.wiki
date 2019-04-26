@@ -1,4 +1,4 @@
-### Wie konfiguriere ich Ausdrucke
+## Wie konfiguriere ich Ausdrucke
 
 Auf manchen Seiten der Urlaubsverwaltung gibt es einen "Drucken" Button. Dieser
 löst ein Drucken der aktuellen Webseite aus. Dies ist nur eine Abkürzung, um die
