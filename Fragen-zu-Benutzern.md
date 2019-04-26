@@ -1,21 +1,31 @@
-### Welcher Benutzer bekommt die Admin-Rechte bei Authentifikation mit LDAP/AD?
+## Welcher Benutzer bekommt die Admin-Rechte bei Authentifikation mit LDAP/AD?
 
-Nach der erfolgreichen Installation der Urlaubsverwaltung bekommt der erste Benutzer, der sich einloggt, automatisch die Rolle
-> OFFICE: darf Einstellungen zur Anwendung vornehmen, die Daten aller Mitarbeiter verwalten, Urlaub für alle Mitarbeiter beantragen/stornieren und Krankmeldungen pflegen
+Nach der erfolgreichen Installation der Urlaubsverwaltung bekommt der erste Benutzer, der sich einloggt, automatisch die Berechtigung:
+> darf Einstellungen zur Anwendung vornehmen, die Daten aller Mitarbeiter verwalten, Urlaub für alle Mitarbeiter beantragen/stornieren und Krankmeldungen pflegen
 
-Dies liegt daran, dass der erste Benutzer, der sich einloggt, normalerweise derjenige ist, der globale Einstellungen wie den E-Mail Versand in der Anwendung konfiguriert. Weitere privilegierte Rollen, wie z.B. BOSS, müssen von diesem Benutzer vergeben werden.
+Dies liegt daran, dass der erste Benutzer, der sich einloggt, normalerweise derjenige ist, der globale Einstellungen wie den E-Mail Versand in der Anwendung konfiguriert. Weitere privilegierte Rollen müssen von diesem ersten Benutzer vergeben werden.
 
 Es ist geplant, das aktuelle Berechtigungskonzept feingranularer zu gestalten:<br/>
 https://github.com/synyx/urlaubsverwaltung/issues/467
 
-### Wo kann ich neue Benutzer anlegen?
+## Wo kann ich neue Benutzer anlegen?
 
 In der Menüleiste gibt es einen Punkt "Benutzer". Hier können neue Benutzer
 erstellt werden. Hier werden sowohl die Stammdaten (Name etc.) des Benutzers
 gepflegt, als auch sein Urlaubsanspruch und seine
 Arbeitszeit.
 
-### Wieso kann ein Benutzer keinen Urlaub beantragen?
+## Wie kann ich Benutzer löschen?
+
+Über die Anwendung kann man Benutzer derzeit nicht löschen, nur deaktivieren.
+Beim Editieren des Benutzers muss folgende Berechtigung ausgewählt werden:
+> hat keinen Zugang mehr zur Urlaubsverwaltung (Daten des Benutzers bleiben bestehen)
+
+![Screenshot_2019-04-25 Urlaubsverwaltung(1)](https://user-images.githubusercontent.com/2204291/56724441-4affd880-674b-11e9-94fc-645578bcfcae.png)
+
+Mit dieser Berechtigung kann sich der Benutzer nicht mehr einloggen, aber seine Daten bleiben zu Archivierungszwecken bestehen.
+
+## Wieso kann ein Benutzer keinen Urlaub beantragen?
 
 Damit ein Benutzer Urlaub beantragen kann, müssen seine Daten vollständig sein.
 Unter dem Menüpunkt "Benutzer" sieht man eine Liste der Benutzer. Klickt man auf
@@ -26,7 +36,7 @@ Arbeitszeiten und Urlaubsanspruch durch Klick auf die Editieren-Aktion
 (Stift-Icon) gepflegt werden. Sobald der Benutzer über alle erforderlichen Daten
 verfügt, sollte er auch in der Lage sein, Urlaub zu beantragen.
 
-### Wie kann ich den Urlaubsanspruch eines Benutzers für das nächste Jahr pflegen?
+## Wie kann ich den Urlaubsanspruch eines Benutzers für das nächste Jahr pflegen?
 
 Bei der Übersicht der Benutzerdaten (vgl. obige Frage) gibt es einen Unterpunkt
 "Urlaubsanspruch". Die angezeigte Jahreszahl stellt standardmäßig das aktuelle
@@ -41,7 +51,7 @@ den gleichen Urlaubsanspruch, den er im aktuellen Jahr hat.
 
 ![Urlaubsanspruch bearbeiten](https://raw.githubusercontent.com/wiki/synyx/urlaubsverwaltung/img/Holiday_next_year.png)
 
-### Muss ich den Resturlaub der Benutzer manuell eintragen?
+## Muss ich den Resturlaub der Benutzer manuell eintragen?
 
 Nein. Zum Anfang eines neuen Jahres (nachts am 1. Januar) läuft automatisch ein
 Prozess, der den Resturlaub für das neue Jahr anhand des bis dato genommenen
