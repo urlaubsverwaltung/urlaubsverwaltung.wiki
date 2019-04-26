@@ -1,4 +1,4 @@
-### Welche Bedingungen muss der Exchange Benutzer erfüllen?
+## Welche Bedingungen muss der Exchange Benutzer erfüllen?
 
 Es wird die E-Mail-Adresse und das Passwort des Exchange Benutzers angegeben,
 der automatisch Termine anlegen soll. Für diese Zugangsdaten muss der
@@ -11,7 +11,7 @@ Außerdem muss der Benutzer über folgende Berechtigungen verfügen:
 (E-Mail-Adresse der Benutzer wird hierzu verwendet)
 
 
-### Muss der konfigurierte Kalender existieren?
+## Muss der konfigurierte Kalender existieren?
 
 Bei der Synchronisierung wird überprüft, ob es bereits einen Kalender mit dem
 angegebenen Namen gibt. Wenn kein Kalender mit diesem Namen existiert, wird
