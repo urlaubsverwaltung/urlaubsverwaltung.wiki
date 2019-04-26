@@ -1,11 +1,11 @@
-### Wie werden Abteilungen Mitarbeiter zugeordnet?
+## Wie werden Abteilungen Mitarbeiter zugeordnet?
 
 In der Menüleiste gibt es einen Punkt "Abteilungen". Hier kann man die
 bestehenden Abteilungen sehen und über das "+"-Symbol neue Abteilungen anlegen.
 Sowohl beim Anlegen als auch beim Bearbeiten einer Abteilung können die
 Mitarbeiter zu der Abteilung zugeordnet werden.
 
-### Wie werden den Abteilungen Abteilungsleiter zugeordnet?
+## Wie werden den Abteilungen Abteilungsleiter zugeordnet?
 
 Damit ein Mitarbeiter überhaupt Abteilungsleiter werden kann, muss er die
 entsprechende Berechtigung erhalten. In der Menüleiste gibt es einen Punkt
