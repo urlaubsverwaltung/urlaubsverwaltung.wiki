@@ -1,22 +1,20 @@
-### Workflow bei Urlaubsanträgen
+## Workflow bei Urlaubsanträgen
 
 ![Workflow bei Urlaubsanträgen](https://raw.githubusercontent.com/wiki/synyx/urlaubsverwaltung/workflow/Urlaub.png)
 [Bild in voller Größe sehen](https://raw.githubusercontent.com/wiki/synyx/urlaubsverwaltung/workflow/Urlaub.png)
 
-
-
-### Wer genehmigt Urlaub?
+## Wer genehmigt Urlaub?
 
 Der Urlaub kann entweder vom Abteilungsleiter des Mitarbeiters oder von
 globalen Chefs genehmigt werden.
 
-### Wird der im Urlaubsantrag ausgewählte Vertreter informiert?
+## Wird der im Urlaubsantrag ausgewählte Vertreter informiert?
 
 Der Vertreter erhält eine Mitteilung per E-Mail, vorausgesetzt der
 E-Mail-Versand ist unter dem Menüpunkt "Einstellungen" aktiviert und korrekt
 konfiguriert.
 
-### Wer wird informiert, wenn ein Urlaubsantrag gestellt wurde?
+## Wer wird informiert, wenn ein Urlaubsantrag gestellt wurde?
 
 Wenn ein Urlaubsantrag gestellt wurde, erhalten sowohl Abteilungsleiter des
 Mitarbeiters als auch globale Chefs eine E-Mail-Benachrichtigung.
@@ -26,7 +24,7 @@ aktiviert)
 Voraussetzung: Der E-Mail-Versand ist unter dem Menüpunkt "Einstellungen"
 aktiviert und korrekt konfiguriert.
 
-### Wer wird informiert, wenn ein Urlaubsantrag genehmigt wurde?
+## Wer wird informiert, wenn ein Urlaubsantrag genehmigt wurde?
 
 Wenn ein Urlaubsantrag genehmigt wurde, erhalten sowohl der betroffene
 Mitarbeiter als auch die Office Nutzer eine E-Mail-Benachrichtigung.
@@ -35,12 +33,12 @@ Mitarbeiter als auch die Office Nutzer eine E-Mail-Benachrichtigung.
 Voraussetzung: Der E-Mail-Versand ist unter dem Menüpunkt "Einstellungen"
 aktiviert und korrekt konfiguriert.
 
-### Wer wird informiert, wenn ein Urlaubsantrag abgelehnt wurde?
+## Wer wird informiert, wenn ein Urlaubsantrag abgelehnt wurde?
 
 Wenn ein Urlaubsantrag abgelehnt wurde, erhält nur der betroffene Mitarbeiter
 eine E-Mail.
 
-### Wie funktioniert der zweistufige Genehmigungsprozess von Urlaubsanträgen?
+## Wie funktioniert der zweistufige Genehmigungsprozess von Urlaubsanträgen?
 
 Der einfache Genehmigungsprozess für Urlaubsanträge sieht vor, dass
 Urlaubsanträge von einem Abteilungsleiter oder Chef genehmigt werden.
@@ -56,7 +54,7 @@ muss der zweistufige Genehmigungsprozess für die einzelnen Abteilungen aktivier
 werden. So lassen sich beide Workflows für jeweils verschiedene Abteilungen
 nutzen.
 
-### Wie kann ich die Art des Urlaubs bei einem Urlaubsantrag bearbeiten?
+## Wie kann ich die Art des Urlaubs bei einem Urlaubsantrag bearbeiten?
 
 Aktuell ist es noch nicht möglich, bestehende Urlaubsanträge zu bearbeiten.
 (offenes Issue #12)
