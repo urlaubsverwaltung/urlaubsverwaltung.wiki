@@ -1,4 +1,19 @@
-## Welcher Benutzer bekommt die Admin-Rechte bei Authentifikation mit LDAP/AD?
+## Welche Berechtigungen gibt es?
+
+In der Urlaubsverwaltung gibt es aktuell folgende Arten von Berechtigungen:
+
+* **inaktiv**: hat keinen Zugang mehr zur Urlaubsverwaltung (Daten des Benutzers bleiben zur Archivierung bestehen)
+* **User**: darf Urlaub für sich selbst beantragen
+* **Abteilungsleiter**: darf Urlaubsanträge für die Benutzer seiner Abteilungen einsehen, genehmigen und ablehnen
+* **Freigabe-Verantwortlicher**: ist bei der zweistufigen Genehmigung von Anträgen verantwortlich für die endgültige Freigabe
+* **Chef**: darf Urlaubsanträge aller Benutzer einsehen, genehmigen und ablehnen
+* **Office**: darf Einstellungen zur Anwendung vornehmen, Mitarbeiter verwalten, Urlaub für Mitarbeiter beantragen/stornieren und Krankmeldungen pflegen
+* **Admin**: Keine fachliche Rolle sondern nur für den Zugriff von Management-Schnittstellen (Spring Boot Actuator).
+
+Es ist geplant, das aktuelle Berechtigungskonzept feingranularer zu gestalten:<br/>
+https://github.com/synyx/urlaubsverwaltung/issues/467
+
+## Welcher Benutzer darf nach der erfolgreichen Installation globale Einstellungen vornehmen?
 
 Nach der erfolgreichen Installation der Urlaubsverwaltung bekommt der erste Benutzer, der sich einloggt, automatisch die Berechtigung:
 > darf Einstellungen zur Anwendung vornehmen, die Daten aller Mitarbeiter verwalten, Urlaub für alle Mitarbeiter beantragen/stornieren und Krankmeldungen pflegen
