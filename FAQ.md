@@ -1,3 +1,7 @@
+Hier soll es Raum geben für Fragen, die bei der Benutzung der Urlaubsverwaltung
+aufkommen können. Der Fragenkatalog erhebt keinen Anspruch auf Vollständigkeit
+und befindet sich im ständigen Wachstum und in Veränderung.
+
 [Fragen zu Benutzern](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zu-Benutzern)  
 [Fragen zu Urlaub](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zu-Urlaub)  
 [Fragen zu Feiertagen](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zu-Feiertagen)  
