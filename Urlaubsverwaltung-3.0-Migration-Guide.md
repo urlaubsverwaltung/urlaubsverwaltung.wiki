@@ -14,6 +14,10 @@ Change:
 
 ## Test data
 
+### New Test Users
+
+take a look at the readme.
+
 ### application.properties
 
 Change:  
