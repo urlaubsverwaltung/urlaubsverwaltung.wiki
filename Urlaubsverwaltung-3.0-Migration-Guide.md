@@ -12,4 +12,12 @@ Change:
 * `uv.security.ldap.sync` to `uv.security.ldap.sync.enabled`
 * `uv.security.activeDirectory.sync` to `uv.security.activeDirectory.sync.enabled`
 
+## Test data
+
+### application.properties
+
+Change:  
+* `testdata.create` to `uv.development.testdata.create`
+
 ## Deprecations
+
