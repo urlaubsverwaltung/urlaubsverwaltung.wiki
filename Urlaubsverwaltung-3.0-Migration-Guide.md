@@ -16,7 +16,7 @@ Change:
 
 ### New Test Users
 
-take a look at the readme.
+Please take a look at the readme to get the new names and passwords.
 
 ### application.properties
 
