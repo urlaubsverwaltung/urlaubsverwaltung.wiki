@@ -27,4 +27,4 @@ Change:
 
 ## Deprecations
 
-* org.synyx.urlaubsverwaltung.security.PersonSyncService
+* [org.synyx.urlaubsverwaltung.security.PersonSyncService](https://github.com/synyx/urlaubsverwaltung/blob/master/src/main/java/org/synyx/urlaubsverwaltung/security/PersonSyncService.java)
