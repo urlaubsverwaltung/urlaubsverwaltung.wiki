@@ -18,7 +18,7 @@ Change:
 
 ### New Test Users
 
-Please take a look at the readme to get the new names and passwords.
+Please take a look at the [readme](https://github.com/synyx/urlaubsverwaltung#testbetrieb) to get the new names and passwords.
 
 ### application.properties
 
