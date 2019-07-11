@@ -27,3 +27,4 @@ Change:
 
 ## Deprecations
 
+* org.synyx.urlaubsverwaltung.security.PersonSyncService
