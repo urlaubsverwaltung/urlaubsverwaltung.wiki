@@ -1,7 +1,13 @@
+##### Table of Contents  
+[3.0 RC1 Migration](#3.0rc1)  
+[3.0 RC2 Migration](#3.0rc2) 
+[3.0 RC5 Migration](#3.0rc5) 
 
 # Before you start
 
 The 'Urlaubsverwaltung' needs ***Java 11 or later and a MariaDB 10.4 or later.*** Java 10 and lower is no longer supported.
+
+<a name="3.0rc1"/>
 
 # 3.0 RC1 Migration
 
@@ -31,14 +37,16 @@ Change:
 
 * [org.synyx.urlaubsverwaltung.security.PersonSyncService](https://github.com/synyx/urlaubsverwaltung/blob/master/src/main/java/org/synyx/urlaubsverwaltung/security/PersonSyncService.java)
 
+<a name="3.0rc2"/>
 
 # 3.0 RC2 Migration
 
 ## Docker
 * Removed default `spring.profiles.active=dev` from docker image.
 
+<a name="3.0rc5"/>
 
-# 3.0 RC3 Migration
+# 3.0 RC5 Migration
 
 ## Breaking Changes
 
