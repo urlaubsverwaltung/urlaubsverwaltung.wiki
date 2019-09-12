@@ -1,6 +1,61 @@
-We will migrate step by step from v2.x to v3.x
 
-* [v2.x -> v3.0 RC1](https://github.com/synyx/urlaubsverwaltung/wiki/Urlaubsverwaltung-3.0-RC1-Migration-Guide)  
-* [v3.0 RC1 -> v3.0 RC2](https://github.com/synyx/urlaubsverwaltung/wiki/Urlaubsverwaltung-3.0-RC2-Migration-Guide)  
-* [v3.0 RC2 -> v3.0 RC3/4](https://github.com/synyx/urlaubsverwaltung/wiki/Urlaubsverwaltung-3.0-RC3-4-Migration-Guide)
-* [v3.0 RC4 -> v3.0 RC5/6](https://github.com/synyx/urlaubsverwaltung/wiki/Urlaubsverwaltung-3.0-RC5-RC6-Migration-Guide)
+# Before you start
+
+The 'Urlaubsverwaltung' needs ***Java 11 or later and a MariaDB 10.4 or later.*** Java 10 and lower is no longer supported.
+
+# 3.0 RC1 Migration
+
+## Security
+
+### application.properties
+
+Change:  
+* `auth` to `uv.security.auth`
+* `uv.security.ldap` to `uv.security.directory-service.ldap`
+* `uv.security.ldap.sync` to `uv.security.directory-service.ldap.sync.enabled`
+* `uv.security.activeDirectory` to `uv.security.directory-service.activeDirectory`
+* `uv.security.activeDirectory.sync` to `uv.security.directory-service.activeDirectory.sync.enabled`
+
+## Test data
+
+### New Test Users
+
+Please take a look at the [readme](https://github.com/synyx/urlaubsverwaltung#testbetrieb) to get the new names and passwords.
+
+### application.properties
+
+Change:  
+* `testdata.create` to `uv.development.testdata.create`
+
+## Deprecations
+
+* [org.synyx.urlaubsverwaltung.security.PersonSyncService](https://github.com/synyx/urlaubsverwaltung/blob/master/src/main/java/org/synyx/urlaubsverwaltung/security/PersonSyncService.java)
+
+
+# 3.0 RC2 Migration
+
+## Docker
+* Removed default `spring.profiles.active=dev` from docker image.
+
+
+# 3.0 RC3 Migration
+
+## Breaking Changes
+
+### API-Change
+
+* `api/availability` now uses `personId` instead of `loginName`. The id of a person can be discovered via `api/person`
+
+### Permissions
+
+* `/api/vacationoverview` is accessible with the Office/Department Head/Boss/Second Stage Authority roles
+* `/api/workdays` only accessible with the Office role
+* `/api/holidays` only accessible with the Office role
+* `/api/persons` only accessible with the Office role
+* `/api/departments` only accessible with the Office role
+* `/api/sicknotes` only accessible with the Office role
+* `/api/vacations` only accessible with the Office role
+* `/api/absences` only accessible with the Office role
+
+
+
