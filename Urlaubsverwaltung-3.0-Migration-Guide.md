@@ -1,6 +1,6 @@
 ##### Table of Contents  
 [3.0 RC1 Migration](#3.0rc1)  
-[3.0 RC2 Migration](#3.0rc2) 
+[3.0 RC2 Migration](#3.0rc2)  
 [3.0 RC5 Migration](#3.0rc5) 
 
 # Before you start
