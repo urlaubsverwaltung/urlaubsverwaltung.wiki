@@ -1,7 +1,8 @@
 ##### Table of Contents  
 [3.0 RC1 Migration](#3.0rc1)  
 [3.0 RC2 Migration](#3.0rc2)  
-[3.0 RC5 Migration](#3.0rc5) 
+[3.0 RC5 Migration](#3.0rc5)  
+[3.0 Migration](#3.0)
 
 # Before you start
 
@@ -66,4 +67,14 @@ Change:
 * `/api/absences` only accessible with the Office role
 
 
+<a name="3.0"/>
+
+# 3.0 Migration
+
+## Breaking Changes
+
+### application.properties
+
+Change:  
+* `uv.workingtime` default parameters are the working days (Monday to Friday)
 
