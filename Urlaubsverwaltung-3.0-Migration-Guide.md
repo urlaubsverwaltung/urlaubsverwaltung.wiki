@@ -2,6 +2,7 @@
 [3.0 RC1 Migration](#3.0rc1)  
 [3.0 RC2 Migration](#3.0rc2)  
 [3.0 RC5 Migration](#3.0rc5)  
+[3.0 RC8 Migration](#3.0rc8)
 [3.0 Migration](#3.0)
 
 # Before you start
@@ -67,9 +68,9 @@ Change:
 * `/api/absences` only accessible with the Office role
 
 
-<a name="3.0"/>
+<a name="3.0rc8"/>
 
-# 3.0 Migration
+# 3.0 RC8 Migration
 
 ## Breaking Changes
 
@@ -77,4 +78,11 @@ Change:
 
 Change:  
 * `uv.workingtime` default parameters are the working days (Monday to Friday)
+* `uv.cron.updateHolidaysAccounts` to `uv.account.update.cron`
+* `uv.cron.endOfSickPayNotification` to `uv.sick-note.end-of-pay-notification.cron`
+* `uv.cron.daysBeforeWaitingApplicationsReminderNotification` to `uv.application.reminder-notification.cron`
+* `uv.cron.ldapSync` to `uv.security.directory-service.sync.cron`
 
+<a name="3.0"/>
+
+# 3.0 Migration
