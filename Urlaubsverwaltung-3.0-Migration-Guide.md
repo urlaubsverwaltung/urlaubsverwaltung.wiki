@@ -2,7 +2,7 @@
 [3.0 RC1 Migration](#3.0rc1)  
 [3.0 RC2 Migration](#3.0rc2)  
 [3.0 RC5 Migration](#3.0rc5)  
-[3.0 RC8 Migration](#3.0rc8)
+[3.0 RC8 Migration](#3.0rc8)  
 [3.0 Migration](#3.0)
 
 # Before you start
