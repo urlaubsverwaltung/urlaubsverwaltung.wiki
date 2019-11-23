@@ -86,3 +86,10 @@ Change:
 <a name="3.0"/>
 
 # 3.0 Migration
+
+## Breaking Changes
+
+### application.properties
+
+Change:
+* `uv.person.canBeManipulated` is now `false` by default
