@@ -93,3 +93,4 @@ Change:
 
 Change:
 * `uv.person.canBeManipulated` is now `false` by default
+* `uv.security.auth` is now `default` by default
