@@ -21,8 +21,8 @@ Change:
 * `auth` to `uv.security.auth`
 * `uv.security.ldap` to `uv.security.directory-service.ldap`
 * `uv.security.ldap.sync` to `uv.security.directory-service.ldap.sync.enabled`
-* `uv.security.activeDirectory` to `uv.security.directory-service.activeDirectory`
-* `uv.security.activeDirectory.sync` to `uv.security.directory-service.activeDirectory.sync.enabled`
+* `uv.security.activeDirectory` to `uv.security.directory-service.active-directory`
+* `uv.security.activeDirectory.sync` to `uv.security.directory-service.active-directory.sync.enabled`
 
 ## Test data
 
