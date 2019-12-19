@@ -99,6 +99,18 @@ Change:
 
 # New Properties Structure with 3.0
 
+This is the yaml representation if you use the properties representation you need to convert e.g.
+
+```
+uv:
+  application:
+    reminder-notification:
+      cron:
+```
+into
+`uv.application.reminder-notification.cron`
+
+
 ```
 uv:
   account:
