@@ -94,3 +94,69 @@ Change:
 Change:
 * `uv.person.canBeManipulated` is now `false` by default
 * `uv.security.auth` is now `default` by default
+
+
+
+# New Properties Structure with 3.0
+
+```
+uv:
+  account:
+    default-vacation-days:
+    update:
+      cron:
+  application:
+    reminder-notification:
+      cron:
+  development:
+    testdata:
+      create:
+  mail:
+    administrator:
+    application-url:
+    sender:
+  security:
+    auth:
+    directory-service:
+      identifier:
+      last-name:
+      first-name:
+      mail-address:
+      sync:
+        cron:
+      filter:
+        member-of:
+        object-class:
+      active-directory:
+        url:
+        domain:
+        sync:
+          enabled:
+          password:
+          user-dn:
+          user-search-base:
+      ldap:
+        url:
+        base:
+        manager-dn:
+        manager-password:
+        user-search-filter:
+        user-search-base:
+        sync:
+          enabled:
+          password:
+          user-dn:
+          user-search-base:
+    oidc:
+      client-id:
+      client-secret:
+      issuer-uri:
+      logout-path:
+  person:
+    can-be-manipulated:
+  sick-note:
+    end-of-pay-notification:
+      cron:
+  workingtime:
+    default-working-days:
+```
