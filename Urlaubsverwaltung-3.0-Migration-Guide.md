@@ -20,7 +20,7 @@ The 'Urlaubsverwaltung' needs ***Java 11 or later and a MariaDB 10.4 or later.**
 Change:  
 * `auth` to `uv.security.auth`
 
-#### uv.security.identifier
+#### uv.security
 * `uv.security.identifier` to `uv.security.directory-service.identifier`
 * `uv.security.firstName` to `uv.security.directory-service.firstName`
 * `uv.security.lastName` to `uv.security.directory-service.lastName`
