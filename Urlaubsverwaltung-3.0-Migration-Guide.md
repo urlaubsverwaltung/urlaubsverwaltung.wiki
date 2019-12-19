@@ -19,9 +19,9 @@ The 'Urlaubsverwaltung' needs ***Java 11 or later and a MariaDB 10.4 or later.**
 
 Change:  
 * `auth` to `uv.security.auth`
-* `uv.security.ldap` to `uv.security.directory-service.ldap`
+* `uv.security.ldap.*` to `uv.security.directory-service.ldap.*`
 * `uv.security.ldap.sync` to `uv.security.directory-service.ldap.sync.enabled`
-* `uv.security.activeDirectory` to `uv.security.directory-service.active-directory`
+* `uv.security.activeDirectory.*` to `uv.security.directory-service.active-directory.*`
 * `uv.security.activeDirectory.sync` to `uv.security.directory-service.active-directory.sync.enabled`
 
 ## Test data
