@@ -20,14 +20,17 @@ The 'Urlaubsverwaltung' needs ***Java 11 or later and a MariaDB 10.4 or later.**
 Change:  
 * `auth` to `uv.security.auth`
 
+#### uv.security.identifier
 * `uv.security.identifier` to `uv.security.directory-service.identifier`
 * `uv.security.firstName` to `uv.security.directory-service.firstName`
 * `uv.security.lastName` to `uv.security.directory-service.lastName`
 * `uv.security.mailAddress` to `uv.security.directory-service.mailAddress`
 
+#### uv.security.filter
 * `uv.security.filter.objectClass` to `uv.security.directory-service.filter.objectClass`
 * `uv.security.filter.memberOf` to `uv.security.directory-service.filter.memberOf`
 
+#### uv.security.ldap
 * `uv.security.ldap.url` to `uv.security.directory-service.ldap.url`
 * `uv.security.ldap.base` to `uv.security.directory-service.ldap.base`
 * `uv.security.ldap.managerDn` to `uv.security.directory-service.ldap.managerDn`
@@ -35,14 +38,17 @@ Change:
 * `uv.security.ldap.userSearchBase` to `uv.security.directory-service.ldap.userSearchBase`
 * `uv.security.ldap.userSearchFilter` to `uv.security.directory-service.ldap.userSearchFilter`
 
+#### uv.security.ldap.sync
 * `uv.security.ldap.sync` to `uv.security.directory-service.ldap.sync.enabled`
 * `uv.security.ldap.sync.userSearchBase` to `uv.security.directory-service.ldap.sync.userSearchBase`
 * `uv.security.ldap.sync.userDn` to `uv.security.directory-service.ldap.sync.userDn`
 * `uv.security.ldap.sync.password` to `uv.security.directory-service.ldap.sync.password`
 
+#### uv.security.activeDirectory
 * `uv.security.activeDirectory.domain` to `uv.security.directory-service.active-directory.domain`
 * `uv.security.activeDirectory.url` to `uv.security.directory-service.active-directory.url`
 
+#### uv.security.activeDirectory.sync
 * `uv.security.activeDirectory.sync` to `uv.security.directory-service.active-directory.sync.enabled`
 * `uv.security.activeDirectory.sync.userSearchBase` to `uv.security.directory-service.active-directory.sync.userSearchBase`
 * `uv.security.activeDirectory.sync.userDn` to `uv.security.directory-service.active-directory.sync.userDn`
