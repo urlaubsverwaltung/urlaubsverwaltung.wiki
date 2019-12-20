@@ -129,76 +129,43 @@ Change:
 
 # New Properties Structure with 3.0
 
-This is the yaml representation if you use the properties representation you need to convert e.g.
-
-```
-uv:
-  application:
-    reminder-notification:
-      cron:
-```
-into
-`uv.application.reminder-notification.cron`
-
-
-```
-uv:
-  account:
-    default-vacation-days:
-    update:
-      cron:
-  application:
-    reminder-notification:
-      cron:
-  development:
-    testdata:
-      create:
-  mail:
-    administrator:
-    application-url:
-    sender:
-  security:
-    auth:
-    directory-service:
-      identifier:
-      last-name:
-      first-name:
-      mail-address:
-      sync:
-        cron:
-      filter:
-        member-of:
-        object-class:
-      active-directory:
-        url:
-        domain:
-        sync:
-          enabled:
-          password:
-          user-dn:
-          user-search-base:
-      ldap:
-        url:
-        base:
-        manager-dn:
-        manager-password:
-        user-search-filter:
-        user-search-base:
-        sync:
-          enabled:
-          password:
-          user-dn:
-          user-search-base:
-    oidc:
-      client-id:
-      client-secret:
-      issuer-uri:
-      logout-path:
-  person:
-    can-be-manipulated:
-  sick-note:
-    end-of-pay-notification:
-      cron:
-  workingtime:
-    default-working-days:
+```properties
+uv.account.default-vacation-days
+uv.account.update.cron
+uv.application.reminder-notification.cron
+uv.development.testdata.create
+uv.mail.administrator
+uv.mail.application-url
+uv.mail.sender
+uv.security.auth
+uv.security.directory-service.identifier
+uv.security.directory-service.last-name
+uv.security.directory-service.first-name
+uv.security.directory-service.mail-address
+uv.security.directory-service.sync.cron
+uv.security.directory-service.filter.member-of
+uv.security.directory-service.filter.object-class
+uv.security.directory-service.active-directory.url
+uv.security.directory-service.active-directory.domain
+uv.security.directory-service.active-directory.sync.enabled
+uv.security.directory-service.active-directory.sync.password
+uv.security.directory-service.active-directory.sync.user-dn
+uv.security.directory-service.active-directory.sync.user-search-base
+uv.security.directory-service.ldap.url
+uv.security.directory-service.ldap.base
+uv.security.directory-service.ldap.manager-dn
+uv.security.directory-service.ldap.manager-password
+uv.security.directory-service.ldap.user-search-filter
+uv.security.directory-service.ldap.user-search-base
+uv.security.directory-service.ldap.sync.enabled
+uv.security.directory-service.ldap.sync.password
+uv.security.directory-service.ldap.sync.user-dn
+uv.security.directory-service.ldap.sync.user-search-base
+uv.security.oidc.client-id
+uv.security.oidc.client-secret
+uv.security.oidc.issuer-uri
+uv.security.oidc.logout-path
+uv.person.can-be-manipulated
+uv.sick-note.end-of-pay-notification.cron
+uv.workingtime.default-working-days
 ```
