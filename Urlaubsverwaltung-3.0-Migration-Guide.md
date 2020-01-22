@@ -9,6 +9,8 @@
 
 The 'Urlaubsverwaltung' needs ***Java 11 or later and a MariaDB 10.4 or later.*** Java 10 and lower is no longer supported.
 
+**MySQL Database is not supported anymore!**
+
 <a name="3.0rc1"/>
 
 # 3.0 RC1 Migration
