@@ -11,7 +11,8 @@ The 'Urlaubsverwaltung' needs ***Java 11 or later and a MariaDB 10.4 or later.**
 
 ## Test Data
 
-TestData will be renamed to DemoData, because this profile should only be used to easily create a demo application with demo data in it.
+The `testdata` profile will be renamed to `demodata`, because this profile should only be used  
+to easily create a demo application with demo data in it and is absolutely not recommended to use in production!
 
 Change:  
 * `uv.development.testdata.create` to `uv.development.demodata.create`
