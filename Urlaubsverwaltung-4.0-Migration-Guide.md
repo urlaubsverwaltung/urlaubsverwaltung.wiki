@@ -9,6 +9,13 @@ The 'Urlaubsverwaltung' needs ***Java 11 or later and a MariaDB 10.4 or later.**
 
 # 4.0 Milestone 1 Migration
 
+## Deprecations from Urlaubsverwaltung 3.x
+
+Classes, methods and properties that were deprecated in Urlaubsverwaltung 3.x have been removed in this release. Please ensure that you aren’t calling deprecated methods before upgrading.
+
+* Mail Configuration GUI
+
+
 ## Test Data
 
 The `testdata` profile will be renamed to `demodata`, because this profile should only be used  
@@ -17,7 +24,10 @@ to easily create a demo application with demo data in it and is absolutely not r
 Change:  
 * `uv.development.testdata.create` to `uv.development.demodata.create`
 
+
 ## Logging
 
 Change:  
 * `logging.file` to `logging.file.name`
+
+
