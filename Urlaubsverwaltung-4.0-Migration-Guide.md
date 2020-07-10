@@ -36,3 +36,7 @@ Change:
 Change:
  * `HOLIDAY` to `PUBLIC_HOLIDAY` as TimeAbsence type
 
+
+## Deprecations in Urlaubsverwaltung 4.x
+
+The google and exchange calendar `Calendar synchronization` feature will be deprecated in favor of the `share calendar` feature with iCal support.
