@@ -16,3 +16,8 @@ to easily create a demo application with demo data in it and is absolutely not r
 
 Change:  
 * `uv.development.testdata.create` to `uv.development.demodata.create`
+
+## Logging
+
+Change:  
+* `logging.file` to `logging.file.name`
