@@ -31,3 +31,8 @@ Change:
 * `logging.file` to `logging.file.name`
 
 
+## Availability API
+
+Change:
+ * `HOLIDAY` to `PUBLIC_HOLIDAY` as TimeAbsence type
+
