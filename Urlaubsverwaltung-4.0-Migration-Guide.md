@@ -20,7 +20,7 @@ Classes, methods and properties that were deprecated in Urlaubsverwaltung 3.x ha
 * Mail Configuration GUI
 
 
-## Test Data -> Demo Data
+## Test Data
 
 The `testdata` profile will be renamed to `demodata`, because this profile should only be used  
 to easily create a demo application with demo data in it and is absolutely not recommended to use in production!
