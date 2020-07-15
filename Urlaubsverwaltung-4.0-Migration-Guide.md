@@ -9,7 +9,11 @@ The 'Urlaubsverwaltung' needs ***Java 11 or later and a MariaDB 10.4 or later.**
 
 # 4.0 Milestone 1 Migration
 
-## Deprecations from Urlaubsverwaltung 3.x
+## Spring Boot
+
+We upgraded the Urlaubsverwaltung to Spring Boot 2.2.x - see [migration guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-2.2-Release-Notes)
+
+## Deprecation's from Urlaubsverwaltung 3.x
 
 Classes, methods and properties that were deprecated in Urlaubsverwaltung 3.x have been removed in this release. Please ensure that you aren’t calling deprecated methods before upgrading.
 
