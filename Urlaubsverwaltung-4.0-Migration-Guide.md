@@ -53,6 +53,11 @@ The google and exchange calendar `Calendar synchronization` feature will be depr
 # 4.0 Milestone 2 Migration
 
 
+## Spring Boot
+
+We upgraded the Urlaubsverwaltung to Spring Boot 2.3.x - see [migration guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-2.3-Release-Notes)
+
+
 ## Active Directory
 
 Change:
