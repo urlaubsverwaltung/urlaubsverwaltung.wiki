@@ -55,6 +55,7 @@ The google and exchange calendar `Calendar synchronization` feature will be depr
 
 ## Active Directory
 
-Add `uv.security.directory-service.active-directory.searchFilter=` to override the searchFilter.
+Change:
+* Add `uv.security.directory-service.active-directory.searchFilter=` to override the searchFilter.
 
 
