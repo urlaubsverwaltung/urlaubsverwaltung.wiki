@@ -1,5 +1,6 @@
 ##### Table of Contents  
 [4.0 Milestone 1 Migration](#4.0m1)  
+[4.0 Milestone 2 Migration](#4.0m2)  
 
 # Before you start
 
@@ -44,3 +45,12 @@ Change:
 ## Deprecations in Urlaubsverwaltung 4.x
 
 The google and exchange calendar `Calendar synchronization` feature will be deprecated in favor of the `share calendar` feature with iCal support. See https://urlaubsverwaltung-demo.synyx.de/web/calendars/share/persons/4 (office/secret)
+
+
+
+<a name="4.0m2"/>
+
+# 4.0 Milestone 2 Migration
+
+
+
