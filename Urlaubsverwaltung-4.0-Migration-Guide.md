@@ -61,6 +61,6 @@ We upgraded the Urlaubsverwaltung to Spring Boot 2.3.x - see [migration guide](h
 ## Active Directory
 
 Change:
-* Add `uv.security.directory-service.active-directory.searchFilter=` to override the search filter.
+* Add `uv.security.directory-service.active-directory.searchFilter` to override the search filter.
 
 
