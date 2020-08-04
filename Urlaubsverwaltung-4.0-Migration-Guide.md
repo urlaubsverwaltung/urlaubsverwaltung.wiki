@@ -72,4 +72,4 @@ Change:
 ## Logging
 
 Change:
-* Remove file logging by default. This can be enabled with basic spring features `logging.file.name` e.g
+* Remove file logging by default. This can be enabled with [basic logging spring features](https://docs.spring.io/spring-boot/docs/2.3.1.RELEASE/reference/html/spring-boot-features.html#boot-features-logging) `logging.file.name` e.g
