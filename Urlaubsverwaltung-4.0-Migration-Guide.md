@@ -64,3 +64,7 @@ Change:
 * Add `uv.security.directory-service.active-directory.search-filter` to override the search filter.
 
 
+## Availability API
+
+Change:
+* Remove sensitive `TimedAbsence Type` data from the availability api.
