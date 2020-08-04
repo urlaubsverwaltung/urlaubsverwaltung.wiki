@@ -68,3 +68,8 @@ Change:
 
 Change:
 * Remove sensitive `TimedAbsence Type` data from the availability api.
+
+## Logging
+
+Change:
+* Remove file logging by default. This can be enabled with basic spring features `logging.file.name` e.g
