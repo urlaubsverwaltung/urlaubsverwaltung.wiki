@@ -64,10 +64,15 @@ Change:
 * Add `uv.security.directory-service.active-directory.search-filter` to override the search filter.
 
 
-## Availability API
+## API Changes
 
-Change:
-* Remove sensitive `TimedAbsence Type` data from the availability api.
+* Removed sensitive `TimedAbsence Type` data from the availability api.
+* Removed wrapping `list` in `/api/vacationoverview`
+* Removed wrapping `sickNotes` in `/api/sicknotes`
+* Removed wrapping `vacations` in `/api/vacations`
+* Removed wrapping `publicHolidays` in `/api/holidays`
+* Removed wrapping `absences` in `/api/absences`
+* Removed wrapping `departments` in `/api/departments`
 
 ## Logging
 
