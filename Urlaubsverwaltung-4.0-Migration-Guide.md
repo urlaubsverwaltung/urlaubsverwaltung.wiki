@@ -73,6 +73,7 @@ Change:
 * Removed wrapping `publicHolidays` in `/api/holidays`
 * Removed wrapping `absences` in `/api/absences`
 * Removed wrapping `departments` in `/api/departments`
+* Move `/api/vacations` to `/api/persons/{id}/vacations?from={yyyy-MM-dd}&to={yyyy-MM-dd}` with optional `ofDepartmentMembers`
 
 ## Logging
 
