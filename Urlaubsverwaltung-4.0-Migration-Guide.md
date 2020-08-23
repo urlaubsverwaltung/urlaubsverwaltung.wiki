@@ -81,3 +81,8 @@ Change:
 <a name="4.0m3"/>
 
 # 4.0 Milestone 3 Migration
+
+## Configuration changes
+
+Change:
+* Replace `uv.security.oidc.logout-path` with `uv.security.oidc.logout-uri` which holds the complete uri and not only a path.
