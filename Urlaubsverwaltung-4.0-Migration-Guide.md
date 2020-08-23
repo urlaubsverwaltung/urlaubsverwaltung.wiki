@@ -1,6 +1,7 @@
 ##### Table of Contents  
 [4.0 Milestone 1 Migration](#4.0m1)  
 [4.0 Milestone 2 Migration](#4.0m2)  
+[4.0 Milestone 3 Migration](#4.0m3)  
 
 # Before you start
 
@@ -74,3 +75,9 @@ Change:
 
 Change:
 * Remove file logging by default. This can be enabled with the [spring boot logging features](https://docs.spring.io/spring-boot/docs/2.3.1.RELEASE/reference/html/spring-boot-features.html#boot-features-logging)
+
+
+
+<a name="4.0m3"/>
+
+# 4.0 Milestone 3 Migration
