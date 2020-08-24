@@ -68,7 +68,7 @@ Change:
 ## API Changes
 
 * Removed sensitive `TimedAbsence Type` data from the availability api.
-* Rename from `list` to `vacations` in `/api/vacationoverview`
+* Rename from `list` to `overviews` in `/api/vacationoverview`
 * Move `/api/vacations` to `/api/persons/{id}/vacations?from={yyyy-MM-dd}&to={yyyy-MM-dd}` with optional `ofDepartmentMembers`
 
 ## Logging
