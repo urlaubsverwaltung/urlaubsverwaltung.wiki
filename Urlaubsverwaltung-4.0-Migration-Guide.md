@@ -9,7 +9,7 @@ The 'Urlaubsverwaltung' needs ***Java 11 or later and a MariaDB 10.4 or later.**
 
 <a name="4.0m1"/>
 
-# 4.0 Milestone 1 Migration
+# 4.0.0 Milestone 1 Migration
 
 ## Spring Boot
 
@@ -43,7 +43,7 @@ Change:
  * `HOLIDAY` to `PUBLIC_HOLIDAY` as TimeAbsence type
 
 
-## Deprecations in Urlaubsverwaltung 4.x
+## Deprecations in Urlaubsverwaltung 4.0.0.M1
 
 The google and exchange calendar `Calendar synchronization` feature will be deprecated in favor of the `share calendar` feature with iCal support. See https://urlaubsverwaltung-demo.synyx.de/web/calendars/share/persons/4 (office/secret)
 
@@ -51,7 +51,7 @@ The google and exchange calendar `Calendar synchronization` feature will be depr
 
 <a name="4.0m2"/>
 
-# 4.0 Milestone 2 Migration
+# 4.0.0 Milestone 2 Migration
 
 
 ## Spring Boot
@@ -80,9 +80,14 @@ Change:
 
 <a name="4.0m3"/>
 
-# 4.0 Milestone 3 Migration
+# 4.0.0 Milestone 3 Migration
 
 ## Configuration changes
 
 Change:
 * Replace `uv.security.oidc.logout-path` with `uv.security.oidc.logout-uri` which holds the complete uri and not only a path.
+
+
+## Deprecations in Urlaubsverwaltung 4.0.0.M3
+
+* `api/vacationoverview`
