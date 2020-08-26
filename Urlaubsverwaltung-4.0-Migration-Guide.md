@@ -2,7 +2,7 @@
 [4.0 Milestone 1 Migration](#4.0m1)  
 [4.0 Milestone 2 Migration](#4.0m2)  
 [4.0 Milestone 3 Migration](#4.0m3)  
-[4.0 Milestone 3 Migration](#4.0m4)  
+[4.0 Milestone 4 Migration](#4.0m4)  
 
 # Before you start
 
