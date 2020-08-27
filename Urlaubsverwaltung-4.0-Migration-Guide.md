@@ -98,3 +98,9 @@ Change:
 <a name="4.0m4"/>
 
 # 4.0.0 Milestone 4 Migration
+
+## Internal person management
+
+Change:
+* remove "add person" in internal person management 
+* remove `uv.person.can-be-manipulated`
