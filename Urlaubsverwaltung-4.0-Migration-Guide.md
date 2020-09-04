@@ -104,3 +104,8 @@ Change:
 Change:
 * remove "add person" in internal person management 
 * remove `uv.person.can-be-manipulated`
+
+
+## API Changes
+
+* Move `/api/absences` to `/api/persons/{id}/absences?from={yyyy-MM-dd}&to={yyyy-MM-dd}` with optional `type` instead of `month` and `year`
