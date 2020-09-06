@@ -110,5 +110,5 @@ Change:
 
 * Move `/api/absences` to `/api/persons/{id}/absences?from={yyyy-MM-dd}&to={yyyy-MM-dd}` with optional `type` instead of `month` and `year`
 * Move `/api/sicknotes` to `/api/persons/{id}/sicknotes?from={yyyy-MM-dd}&to={yyyy-MM-dd}` instead of `month` and `year`
-* Move `/api/holidays` to `/api/persons/{id}/holidays?from={yyyy-MM-dd}&to={yyyy-MM-dd}` instead of `month` and `year`
+* Move `/api/holidays` to `/api/persons/{id}/public-holidays?from={yyyy-MM-dd}&to={yyyy-MM-dd}` instead of `month` and `year`
 * Move `/api/workdays` to `/api/persons/{id}/workdays?from={yyyy-MM-dd}&to={yyyy-MM-dd}` with optional `length` instead of `month` and `year`
