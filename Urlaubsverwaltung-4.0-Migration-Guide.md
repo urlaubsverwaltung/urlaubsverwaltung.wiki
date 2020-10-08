@@ -5,6 +5,7 @@
 [4.0 Milestone 4 Migration](#4.0m4)  
 [4.0 Milestone 5 Migration](#4.0m5)  
 [4.0 Milestone 6 Migration](#4.0m6)  
+[4.0 Milestone 7 Migration](#4.0m7)  
 
 # Before you start
 
@@ -129,3 +130,10 @@ No breaking changes.
 
 Change:
 * Remove `uv.mail.application-url` this will be determined automatically.
+
+
+<a name="4.0m7"/>
+
+# 4.0.0 Milestone 7 Migration
+
+No breaking changes.
