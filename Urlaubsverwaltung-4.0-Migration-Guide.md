@@ -3,6 +3,8 @@
 [4.0 Milestone 2 Migration](#4.0m2)  
 [4.0 Milestone 3 Migration](#4.0m3)  
 [4.0 Milestone 4 Migration](#4.0m4)  
+[4.0 Milestone 5 Migration](#4.0m5)  
+[4.0 Milestone 6 Migration](#4.0m6)  
 
 # Before you start
 
@@ -112,3 +114,15 @@ Change:
 * Move `/api/sicknotes` to `/api/persons/{id}/sicknotes?from={yyyy-MM-dd}&to={yyyy-MM-dd}` instead of `month` and `year`
 * Move `/api/holidays` to `/api/persons/{id}/public-holidays?from={yyyy-MM-dd}&to={yyyy-MM-dd}` instead of `month` and `year`
 * Move `/api/workdays` to `/api/persons/{id}/workdays?from={yyyy-MM-dd}&to={yyyy-MM-dd}` with optional `length` instead of `month` and `year`
+
+<a name="4.0m5"/>
+
+# 4.0.0 Milestone 5 Migration
+
+No breaking changes.
+
+<a name="4.0m6"/>
+
+# 4.0.0 Milestone 6 Migration
+
+No breaking changes.
