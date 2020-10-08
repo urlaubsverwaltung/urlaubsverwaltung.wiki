@@ -125,4 +125,7 @@ No breaking changes.
 
 # 4.0.0 Milestone 6 Migration
 
-No breaking changes.
+## Configuration changes
+
+Change:
+* Remove `uv.mail.application-url` this will be determined automatically.
