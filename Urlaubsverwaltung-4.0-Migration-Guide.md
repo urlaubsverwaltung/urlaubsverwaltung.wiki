@@ -9,7 +9,7 @@
 
 # Before you start
 
-The 'Urlaubsverwaltung' needs ***Java 11 or later and a MariaDB 10.4 or later.***
+The 'Urlaubsverwaltung' needs ***Java 11 or later and a MariaDB 10.5 or later.***
 
 <a name="4.0m1"/>
 
@@ -137,3 +137,12 @@ Change:
 # 4.0.0 Milestone 7 Migration
 
 No breaking changes.
+
+
+<a name="4.0"/>
+
+# 4.0.0 Migration
+
+## Database
+
+We test the 'Urlaubsverwaltung' against MariaDB 10.5 so it is the recommended Database. 
