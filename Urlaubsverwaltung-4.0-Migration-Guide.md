@@ -146,4 +146,10 @@ No breaking changes.
 
 ## Database
 
-We test the 'Urlaubsverwaltung' against MariaDB 10.5 so it is the recommended Database. 
+We test the 'Urlaubsverwaltung' against MariaDB 10.5 so it is the recommended Database.
+
+
+## Configuration changes
+
+Change:
+* readded the `uv.mail.application-url` because the automatic detection did not work for every case. Especially when no request was involved.
