@@ -153,3 +153,4 @@ We test the 'Urlaubsverwaltung' against MariaDB 10.5 so it is the recommended Da
 
 Change:
 * readded the `uv.mail.application-url` because the automatic detection did not work for every case. Especially when no request was involved.
+* To expose prometheus endpoint additionally configuration is needed `management.endpoints.web.exposure.include=prometheus` and `management.endpoint.prometheus.enabled=true`, see [Spring Docs](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-features.html#production-ready-endpoints) for further information.
