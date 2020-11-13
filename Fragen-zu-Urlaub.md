@@ -78,3 +78,7 @@ nachgesehen werden.
 
 Der Urlaub der im bisherigen Jahr noch nicht genommen wurde wird in das folgende Jahr übernommen. Diese Übernahme passiert in den Standard-Einstellungen am 1.1. des Folgejahres um 05:00 Uhr.
 Der übernommene Resturlaub beinhaltet alle bis zum 31.12. nicht genommenen Urlaubstage. Dieser Resturlaub kann dann bis zum Ende des Monats März genommen werden.
+
+## Technische Dokumentation für Application Status
+
+![Application Status](https://user-images.githubusercontent.com/142107/99073049-76f4e000-25b5-11eb-8d71-c006f217a70a.png)
