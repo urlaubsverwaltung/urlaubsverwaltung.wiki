@@ -1,3 +1,5 @@
+![](https://img.shields.io/badge/status-deprecated-yellow) 
+
 ## Welche Bedingungen muss der Exchange Benutzer erfüllen?
 
 Es wird die E-Mail-Adresse und das Passwort des Exchange Benutzers angegeben,
