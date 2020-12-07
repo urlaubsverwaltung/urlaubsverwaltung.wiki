@@ -10,6 +10,6 @@ und befindet sich im ständigen Wachstum und in Veränderung.
 [Fragen zu Abteilungen](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zu-Abteilungen)  
 [Fragen zur Exchange Anbindung](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zur-Exchange-Anbindung)  
 [Fragen zur Google Kalender Anbindung](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zur-Google-Kalender-Anbindung)  
-[Fragen zur iCal Kalenderfreigabe](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zur-iCal-Kalenderfreigabe) 
+[Fragen zur iCal Kalenderfreigabe](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zur-iCal-Kalenderfreigabe)  
 [Fragen zu E-Mails](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zu-E-Mails)  
 [Fragen zum Drucken](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zum-Drucken)  
