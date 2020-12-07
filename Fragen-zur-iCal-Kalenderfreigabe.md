@@ -20,7 +20,7 @@ Eine Freigabe kann über folgende Schritte gelöscht werden:
 2. Wähle beim betreffenden Kalender "Freigabe löschen". Durch das Löschen ist der Zugriff über den geheimen Link nicht mehr möglich.
 
 
-#### Welche Möglichkeiten habe ich eine iCal Kalenderfreigabe in meinem Client zu verwenden.
+#### Welche Möglichkeiten habe ich eine iCal Kalenderfreigabe in meinem Client zu verwenden?
 
 Hier eine Liste von Anleitungen beliebter Kalenderlösungen, welche die iCal Kalenderfreigabe unterstützen:
 
