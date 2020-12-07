@@ -1,3 +1,5 @@
+![](https://img.shields.io/badge/status-deprecated-yellow) 
+
 Die Urlaubsverwaltung kann an einen Google Kalender angebunden werden, dazu sind folgende Dinge nötig
 
 1. **Google Kalender API** aktivieren ([Enable and disable APIs](https://cloud.google.com/apis/docs/enable-disable-apis))
