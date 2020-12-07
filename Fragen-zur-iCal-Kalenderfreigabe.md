@@ -10,8 +10,16 @@ Die Urlaubsverwaltung bietet die folgenden Möglichkeiten für eine iCal Kalende
 
 Die Kalenderfreigabe kann pro Benutzer konfiguriert werden. Um die Konfiguration in der Urlaubsverwaltung durchzuführen sind folgende Schritte zu tun:
 1. Klicke auf "Kalenderfreigabe" in der Übersichtsseite oberhalb des Kalenders
+
+<a href="https://user-images.githubusercontent.com/142107/101412217-816b7680-38e2-11eb-9582-e174b5f5bc51.png"><img src="https://user-images.githubusercontent.com/142107/101412217-816b7680-38e2-11eb-9582-e174b5f5bc51.png" width="300" /></a>
+
 2. Wähle z. Bsp. "Meinen Kalender freigeben"
+
+<a href="https://user-images.githubusercontent.com/142107/101412216-80d2e000-38e2-11eb-9861-6dabba4339fd.png"><img src="https://user-images.githubusercontent.com/142107/101412216-80d2e000-38e2-11eb-9861-6dabba4339fd.png" width="300" /></a>
+
 3. Es wird ein geheimer Link generiert, welchen du jetzt zum Abonnieren verwenden kannst. Weitere Infos über das Abonnieren findest du [hier](#welche-m%C3%B6glichkeiten-habe-ich-eine-ical-kalenderfreigabe-in-meinem-client-zu-verwenden).
+
+<a href="https://user-images.githubusercontent.com/142107/101412213-80d2e000-38e2-11eb-8555-4defb0dc0ae7.png"><img src="https://user-images.githubusercontent.com/142107/101412213-80d2e000-38e2-11eb-8555-4defb0dc0ae7.png" width="300" /></a>
 
 #### Wie kann ich eine Freigabe löschen?
 
@@ -19,6 +27,7 @@ Eine Freigabe kann über folgende Schritte gelöscht werden:
 1. Klicke auf "Kalenderfreigabe" in der Übersichtsseite oberhalb des Kalenders
 2. Wähle beim betreffenden Kalender "Freigabe löschen". Durch das Löschen ist der Zugriff über den geheimen Link nicht mehr möglich.
 
+<a href="https://user-images.githubusercontent.com/142107/101412210-803a4980-38e2-11eb-8c7c-cfdaa1a96724.png"><img src="https://user-images.githubusercontent.com/142107/101412210-803a4980-38e2-11eb-8c7c-cfdaa1a96724.png" width="300" /></a>
 
 #### Welche Möglichkeiten habe ich eine iCal Kalenderfreigabe in meinem Client zu verwenden?
 
