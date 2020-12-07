@@ -27,6 +27,9 @@ Die Kalenderfreigabe kann pro Benutzer konfiguriert werden. Um die Konfiguration
 
 Eine Freigabe kann über folgende Schritte gelöscht werden:
 1. Klicke auf "Kalenderfreigabe" in der Übersichtsseite oberhalb des Kalenders
+
+<a href="https://user-images.githubusercontent.com/142107/101412217-816b7680-38e2-11eb-9582-e174b5f5bc51.png"><img src="https://user-images.githubusercontent.com/142107/101412217-816b7680-38e2-11eb-9582-e174b5f5bc51.png" width="300" /></a>
+
 2. Wähle beim betreffenden Kalender "Freigabe löschen". Durch das Löschen ist der Zugriff über den geheimen Link nicht mehr möglich.
 
 <a href="https://user-images.githubusercontent.com/142107/101412210-803a4980-38e2-11eb-8c7c-cfdaa1a96724.png"><img src="https://user-images.githubusercontent.com/142107/101412210-803a4980-38e2-11eb-8c7c-cfdaa1a96724.png" width="300" /></a>
