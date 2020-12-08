@@ -6,7 +6,7 @@ Die Urlaubsverwaltung bietet die folgenden Möglichkeiten für eine iCal Kalende
 * Abteilung: Der Freigabe-Link enthält die Abwesenheiten deiner Abteilung
 * Firma: Der Freigabe-Link enthält die Abwesenheiten deiner Firma. Diese Freigabe ist nur möglich, wenn ein Office-Benutzer die Konfigurationsmöglichkeit erlaubt hat.
 
-Diesen Freigabe-Link kennst nur du. Gehe verantwortungsvoll damit um. Jeder, der diese URL kennt, hat Zugriff auf deinen Kalender. 
+**Diesen Freigabe-Link kennst nur du. Gehe verantwortungsvoll damit um. Jeder, der diese URL kennt, hat Zugriff auf deinen Kalender. **
 
 #### Wie kann ich einen Kalender per iCal freigeben?
 
