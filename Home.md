@@ -6,7 +6,8 @@ see [synyx/urlaubsverwaltung](https://github.com/synyx/urlaubsverwaltung#urlaubs
 
 
 # Supported Version
-The 'Urlaubsverwaltung' version on the master branch is in actively development. See ["Supported Versions"](https://github.com/synyx/urlaubsverwaltung/blob/master/SECURITY.md) for more details and EOL dates.
+The 'Urlaubsverwaltung' version on the master branch is in actively development.  
+See ["Supported Versions"](https://github.com/synyx/urlaubsverwaltung/blob/master/SECURITY.md) for more details and EOL dates.
 
 
 # Help
