@@ -81,4 +81,4 @@ Der übernommene Resturlaub beinhaltet alle bis zum 31.12. nicht genommenen Urla
 
 ## Technische Dokumentation für Application Status
 
-![Application Status](https://user-images.githubusercontent.com/142107/101901734-cc6edd80-3bb1-11eb-9574-6a6271d358f9.png)
+![application-status](https://user-images.githubusercontent.com/142107/101906864-f4fad580-3bb9-11eb-8e7a-2c4eb87bf28c.png)
