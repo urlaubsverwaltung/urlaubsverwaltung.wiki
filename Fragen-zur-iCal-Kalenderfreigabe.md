@@ -1,3 +1,13 @@
+##### Inhaltsverzeichnis  
+[Welche Formen der iCal Kalenderfreigabe gibt es?](#1)  
+[Wie kann ich einen Kalender per iCal freigeben?](#2)  
+[Wie kann ich eine Freigabe löschen?](#3)  
+[Welche Möglichkeiten habe ich eine iCal Kalenderfreigabe in meinem Client zu verwenden?](#4)  
+[Wird die iCal Kalenderfreigabe die bisherigen Kalenderintegrationen wie Exchange und Google Calendar ersetzen?](#5)  
+
+
+<a name="1"/>
+
 #### Welche Formen der iCal Kalenderfreigabe gibt es?
 
 Die Urlaubsverwaltung bietet die folgenden Möglichkeiten für eine iCal Kalenderfreigabe:
@@ -7,6 +17,8 @@ Die Urlaubsverwaltung bietet die folgenden Möglichkeiten für eine iCal Kalende
 * Firma: Der Freigabe-Link enthält die Abwesenheiten deiner Firma. Diese Freigabe ist nur möglich, wenn ein Office-Benutzer die Konfigurationsmöglichkeit erlaubt hat.
 
 Diesen Freigabe-Link kennst nur du. Gehe verantwortungsvoll damit um. Jeder, der diese URL kennt, hat Zugriff auf deinen Kalender.
+
+<a name="2"/>
 
 #### Wie kann ich einen Kalender per iCal freigeben?
 
@@ -23,6 +35,8 @@ Die Kalenderfreigabe kann pro Benutzer konfiguriert werden. Um die Konfiguration
 
 <div align="center"><a href="https://user-images.githubusercontent.com/142107/101412213-80d2e000-38e2-11eb-8555-4defb0dc0ae7.png"><img src="https://user-images.githubusercontent.com/142107/101412213-80d2e000-38e2-11eb-8555-4defb0dc0ae7.png" width="800" /></a></div>
 
+<a name="3"/>
+
 #### Wie kann ich eine Freigabe löschen?
 
 Eine Freigabe kann über folgende Schritte gelöscht werden:
@@ -34,6 +48,8 @@ Eine Freigabe kann über folgende Schritte gelöscht werden:
 
 <div align="center"><a href="https://user-images.githubusercontent.com/142107/101412210-803a4980-38e2-11eb-8c7c-cfdaa1a96724.png"><img src="https://user-images.githubusercontent.com/142107/101412210-803a4980-38e2-11eb-8c7c-cfdaa1a96724.png" width="800" /></a></div>
 
+<a name="4"/>
+
 #### Welche Möglichkeiten habe ich eine iCal Kalenderfreigabe in meinem Client zu verwenden?
 
 Hier eine Liste von Anleitungen beliebter Kalenderlösungen, welche die iCal Kalenderfreigabe unterstützen:
@@ -42,6 +58,8 @@ Hier eine Liste von Anleitungen beliebter Kalenderlösungen, welche die iCal Kal
 * [Google Calendar](https://support.google.com/calendar/answer/37100)
 * [Mircosoft Outlook](https://support.microsoft.com/de-de/office/importieren-oder-abonnieren-eines-kalenders-in-outlook-com-cff1429c-5af6-41ec-a5b4-74f2c278e98c)
 * [Mozilla Thunderbird](https://support.mozilla.org/de/kb/neue-kalender-erstellen#w_icalendar-ics)
+
+<a name="5"/>
 
 #### Wird die iCal Kalenderfreigabe die bisherigen Kalenderintegrationen wie Exchange und Google Calendar ersetzen?
 
