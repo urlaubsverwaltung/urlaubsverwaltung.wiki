@@ -5,6 +5,7 @@
 [Welche Möglichkeiten habe ich eine iCal Kalenderfreigabe in meinem Client zu verwenden?](#4)  
 [Wird die iCal Kalenderfreigabe die bisherigen Kalenderintegrationen wie Exchange und Google Calendar ersetzen?](#5)  
 
+<br/>
 
 <a name="1"/>
 
