@@ -40,12 +40,11 @@ Mit dieser Berechtigung kann sich der Benutzer nicht mehr einloggen, aber seine 
 ## Wieso kann ein Benutzer keinen Urlaub beantragen?
 
 Damit ein Benutzer Urlaub beantragen kann, müssen seine Daten vollständig sein.
-Unter dem Menüpunkt "Benutzer" sieht man eine Liste der Benutzer. Klickt man auf
-einen Benutzer (Klick auf ganze Zeile) gelangt man auf die Übersichtsseite des
-Benutzers. Klickt man auf das Details-Icon) gelangt man auf die Übersicht der
-Daten des Benutzers. Hier können die einzelnen Benutzerdaten wie Stammdaten,
-Arbeitszeiten und Urlaubsanspruch durch Klick auf die Editieren-Aktion
-(Stift-Icon) gepflegt werden. Sobald der Benutzer über alle erforderlichen Daten
+In der Regel ist für den Zeitraum des Urlaubsantrags kein Urlaubsanspruch konfiguriert oder keine Arbeitszeiten erfasst.
+
+Unter dem Menüpunkt "Benutzer" sieht man eine Liste der Benutzer.
+Mit Klick auf "Details" des betreffenden Benutzers gelangt man zur Übersicht der Daten des Benutzers. Hier können die einzelnen Benutzerdaten wie Stammdaten,
+Arbeitszeiten und Urlaubsanspruch durch Klick auf die Editieren-Aktion (Stift-Icon) gepflegt werden. Sobald der Benutzer über alle erforderlichen Daten
 verfügt, sollte er auch in der Lage sein, Urlaub zu beantragen.
 
 ## Wie kann ich den Urlaubsanspruch eines Benutzers für das nächste Jahr pflegen?
