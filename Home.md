@@ -2,18 +2,20 @@ The 'Urlaubsverwaltung' is a web application to manage absences electronically.
 
 Using vacation requests, an employee can make a request that can be approved, rejected or canceled by the authorized person. Every employee can maintain their overtime in order to always have an overview and if a person should be absent, the sick note can be maintained directly.
 
-see [synyx/urlaubsverwaltung](https://github.com/synyx/urlaubsverwaltung#urlaubsverwaltung----) for more details.
+see [synyx/urlaubsverwaltung](https://github.com/synyx/urlaubsverwaltung#urlaubsverwaltung----) or [landingpage](https://urlaubsverwaltung.cloud) for further details.
 
+## Supported Version
 
-# Supported Version
 The 'Urlaubsverwaltung' version on the master branch is in actively development.  
 See ["Supported Versions"](https://github.com/synyx/urlaubsverwaltung/blob/master/SECURITY.md) for more details and EOL dates.
 
 
-# Help
+## Help
+
 [FAQ](https://github.com/synyx/urlaubsverwaltung/wiki/FAQ)  
 
 
-# Migration Guide
+## Migration Guides
+
 [v2.x → v3.x](https://github.com/synyx/urlaubsverwaltung/wiki/Urlaubsverwaltung-3.0-Migration-Guide)  
 [v3.x → v4.x](https://github.com/synyx/urlaubsverwaltung/wiki/Urlaubsverwaltung-4.0-Migration-Guide)
