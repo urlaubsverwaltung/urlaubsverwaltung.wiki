@@ -79,6 +79,14 @@ nachgesehen werden.
 Der Urlaub der im bisherigen Jahr noch nicht genommen wurde wird in das folgende Jahr übernommen. Diese Übernahme passiert in den Standard-Einstellungen am 1.1. des Folgejahres um 05:00 Uhr.
 Der übernommene Resturlaub beinhaltet alle bis zum 31.12. nicht genommenen Urlaubstage. Dieser Resturlaub kann dann bis zum Ende des Monats März genommen werden.
 
+![Urlaubsvertretung am Antrag](img/vertretung.png)
+
+## Kann eine Urlaubsvertretung angegeben werden?
+
+Ja, bei der Antragsstellung können optional eine oder mehrere Urlaubsvertretungen angegeben werden. Für jede Vertretung kann eine eigene Notiz hinterlegt werden. Die ausgewählten Personen werden über die Vertretung per E-Mail benachrichtigt. Außerdem ist für die Vertretung unter dem Menü-Punkt "Urlaub" im Abschnitt "Aktuelle und zukünftige Vertretungen" eine Übersicht aller Vertretungen einsehbar.
+
+![Übersicht zu aktuellen und zukünftigen Vertretungen](img/uebersicht-vertretungen.png)
+
 ## Technische Dokumentation für Application Status
 
 ![application-status](https://user-images.githubusercontent.com/142107/101906864-f4fad580-3bb9-11eb-8e7a-2c4eb87bf28c.png)
