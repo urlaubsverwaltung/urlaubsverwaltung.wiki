@@ -29,7 +29,7 @@ Die Urlaubsverwaltung nutzt zur Verwaltung von Benutzeren einen konfigurierbaren
 
 ## Wie kann ich Benutzer löschen?
 
-Über die Anwendung kann man Benutzer derzeit nicht löschen, nur deaktivieren.
+Über die Anwendung kann man Benutzer nicht löschen, nur inaktivieren.
 Beim Editieren des Benutzers muss folgende Berechtigung ausgewählt werden:
 > hat keinen Zugang mehr zur Urlaubsverwaltung (Daten des Benutzers bleiben bestehen)
 
