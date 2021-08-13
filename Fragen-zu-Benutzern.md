@@ -25,10 +25,7 @@ https://github.com/synyx/urlaubsverwaltung/issues/467
 
 ## Wo kann ich neue Benutzer anlegen?
 
-In der Menüleiste gibt es einen Punkt "Benutzer". Hier können neue Benutzer
-erstellt werden. Hier werden sowohl die Stammdaten (Name etc.) des Benutzers
-gepflegt, als auch sein Urlaubsanspruch und seine
-Arbeitszeit.
+Die Urlaubsverwaltung nutzt zur Verwaltung von Benutzeren einen konfigurierbaren Security Provider. Sobald ein Benutzer sich an der Urlaubsverwaltung anmeldet wird dieser für die Urlaubsverwaltung angelegt. Weitere Details zur Konfiguration des Security Providers sind [hier](https://github.com/synyx/urlaubsverwaltung#security-provider-konfigurieren) zu finden.
 
 ## Wie kann ich Benutzer löschen?
 
