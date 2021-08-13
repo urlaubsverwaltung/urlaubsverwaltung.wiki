@@ -12,4 +12,4 @@ und befindet sich im ständigen Wachstum und in Veränderung.
 [Fragen zu E-Mails](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zu-E-Mails)\
 [Fragen zum Drucken](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zum-Drucken)\
 ![](https://img.shields.io/badge/status-deprecated-yellow) [Fragen zur Exchange Anbindung](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zur-Exchange-Anbindung)\
-![](https://img.shields.io/badge/status-deprecated-yellow) [Fragen zur Google Kalender Anbindung](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zur-Google-Kalender-Anbindung)\
+![](https://img.shields.io/badge/status-deprecated-yellow) [Fragen zur Google Kalender Anbindung](https://github.com/synyx/urlaubsverwaltung/wiki/Fragen-zur-Google-Kalender-Anbindung)
