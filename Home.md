@@ -14,8 +14,14 @@ See ["Supported Versions"](https://github.com/synyx/urlaubsverwaltung/blob/maste
 
 [FAQ](https://github.com/synyx/urlaubsverwaltung/wiki/FAQ)  
 
+## Technical Documentation
 
-## Migration Guides
+### Migration Guides
+
 [v4.x → v5.x](https://github.com/synyx/urlaubsverwaltung/wiki/Urlaubsverwaltung-5.0-Migration-Guide) (preview)  
 [v3.x → v4.x](https://github.com/synyx/urlaubsverwaltung/wiki/Urlaubsverwaltung-4.0-Migration-Guide)  
 [v2.x → v3.x](https://github.com/synyx/urlaubsverwaltung/wiki/Urlaubsverwaltung-3.0-Migration-Guide)  
+
+### Application Status
+
+![application-status](https://user-images.githubusercontent.com/142107/101906864-f4fad580-3bb9-11eb-8e7a-2c4eb87bf28c.png)
