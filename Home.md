@@ -12,7 +12,7 @@ See ["Supported Versions"](https://github.com/synyx/urlaubsverwaltung/blob/maste
 
 ## Help
 
-[Help](https://urlaubsverwaltung.cloud/hilfe)  
+[Help & Documentation (in German Language)](https://urlaubsverwaltung.cloud/hilfe/#dokumentation)  
 
 ## Technical Documentation
 
