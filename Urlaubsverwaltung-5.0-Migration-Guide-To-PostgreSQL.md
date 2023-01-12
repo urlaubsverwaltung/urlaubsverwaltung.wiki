@@ -36,7 +36,7 @@ LOAD DATABASE
 
 Please replace everything in the `${...}` with your values.
 
-## Create empty database in PostgreSQl
+### Create empty database in PostgreSQL
 
 Now you need to [create an empty database](https://www.postgresql.org/docs/current/sql-createdatabase.html)  in PostgreSQL.  
 If you want to use our default configuration than you should name it `urlaubsverwaltung`
