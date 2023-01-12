@@ -42,7 +42,7 @@ Now you need to [create an empty database](https://www.postgresql.org/docs/curre
 If you want to use our default configuration than you should name it `urlaubsverwaltung`
 
 
-# Migrate data
+### Migrating data
 
 if you want to check your configuration by running
 
