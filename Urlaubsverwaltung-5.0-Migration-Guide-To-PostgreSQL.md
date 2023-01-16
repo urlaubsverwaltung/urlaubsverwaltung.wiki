@@ -30,16 +30,16 @@ Create the file `/tmp/pgloader-command` with the following content
 LOAD DATABASE
     FROM mysql://${mariadb_username}:${mariadb_password}@localhost:${mariadb_port}/${database_name}
     INTO pgsql://${pqsql_username}:${pgsql_password}@localhost:${pgsql_port}/${database_name}
+  WITH data only
+  EXCLUDING TABLE NAMES MATCHING 'shedlock,SPRING_SESSION,SPRING_SESSION_ATTRIBUTES'
   ALTER SCHEMA 'urlaubsverwaltung' RENAME TO 'public';
 ```
 
 Please replace everything in the `${...}` with your values.
 
-### Create empty database in PostgreSQL
+### Generate Schema in PostgreSQL
 
-Now you need to [create an empty database](https://www.postgresql.org/docs/current/sql-createdatabase.html)  in PostgreSQL.  
-If you want to use our default configuration than you should name it `urlaubsverwaltung`
-
+Update and configure the Urlaubsverwaltung 5.x to use the PostgreSQL and start the application for the first time. The database schema with its tables will be generated.
 
 ### Migrating data
 
@@ -55,4 +55,4 @@ and if everything seems good you can migrate the data with
 $ pgloader --verbose /tmp/pgloader-command
 ```
 
-Now your data was moved from the MariaDB into the PostgreSQL and you can update to Urlaubsverwaltung 5.0 and start the application.
+Now your data was moved from the MariaDB into the PostgreSQL. Have fun!
