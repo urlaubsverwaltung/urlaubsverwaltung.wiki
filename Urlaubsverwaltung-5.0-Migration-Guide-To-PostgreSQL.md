@@ -28,10 +28,9 @@ Create the file `/tmp/pgloader-command` with the following content
 
 ```
 LOAD DATABASE
-  FROM mariadb://${mariadb_username}:${mariadb_password}@localhost/${database_name}
-  INTO pgsql://${pqsql_username}:${pgsql_password}@localhost/${database_name}
-
-  ALTER SCHEMA 'urlaubsverwaltung' RENAME TO 'public'
+    FROM mysql://${mariadb_username}:${mariadb_password}@localhost:${mariadb_port}/${database_name}
+    INTO pgsql://${pqsql_username}:${pgsql_password}@localhost:${pgsql_port}/${database_name}
+  ALTER SCHEMA 'urlaubsverwaltung' RENAME TO 'public';
 ```
 
 Please replace everything in the `${...}` with your values.
