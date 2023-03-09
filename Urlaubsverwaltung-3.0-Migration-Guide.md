@@ -60,7 +60,7 @@ Change:
 
 ### New Test Users
 
-Please take a look at the [readme](https://github.com/synyx/urlaubsverwaltung#testbetrieb) to get the new names and passwords.
+Please take a look at the [readme](https://github.com/urlaubsverwaltung/urlaubsverwaltung#testbetrieb) to get the new names and passwords.
 
 ### application.properties
 
@@ -69,7 +69,7 @@ Change:
 
 ## Deprecations
 
-* [org.synyx.urlaubsverwaltung.security.PersonSyncService](https://github.com/synyx/urlaubsverwaltung/blob/master/src/main/java/org/synyx/urlaubsverwaltung/security/PersonSyncService.java)
+* [org.synyx.urlaubsverwaltung.security.PersonSyncService](https://github.com/urlaubsverwaltung/urlaubsverwaltung/blob/master/src/main/java/org/synyx/urlaubsverwaltung/security/PersonSyncService.java)
 
 <a name="3.0rc2"/>
 
