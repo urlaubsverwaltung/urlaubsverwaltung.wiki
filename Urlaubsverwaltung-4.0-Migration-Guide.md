@@ -50,7 +50,7 @@ Change:
 
 ## Deprecations in Urlaubsverwaltung 4.0.0.M1
 
-The google and exchange calendar `Calendar synchronization` feature will be deprecated in favor of the `share calendar` feature with iCal support. See https://urlaubsverwaltung-demo.synyx.de/web/calendars/share/persons/4 (office/secret)
+The google and exchange calendar `Calendar synchronization` feature will be deprecated in favor of the `share calendar` feature with iCal support. See https://demo.urlaubsverwaltung.cloud/web/calendars/share/persons/4 (office/secret)
 
 
 
