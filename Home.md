@@ -2,12 +2,12 @@ The **Urlaubsverwaltung** is a web application to manage absences electronically
 
 Using vacation requests, an employee can make a request that can be approved, rejected or canceled by the authorized person. Every employee can maintain their overtime in order to always have an overview and if a person should be absent, the sick note can be maintained directly.
 
-see [synyx/urlaubsverwaltung](https://github.com/synyx/urlaubsverwaltung#urlaubsverwaltung----) or our [landingpage](https://urlaubsverwaltung.cloud) for further details.
+see [urlaubsverwaltung/urlaubsverwaltung](https://github.com/urlaubsverwaltung/urlaubsverwaltung#urlaubsverwaltung----) or our [landingpage](https://urlaubsverwaltung.cloud) for further details.
 
 ## Supported Version
 
 The Urlaubsverwaltung version on the master branch is in actively development.  
-See ["Supported Versions"](https://github.com/synyx/urlaubsverwaltung/blob/master/SECURITY.md) for more details and EOL dates.
+See ["Supported Versions"](https://github.com/urlaubsverwaltung/urlaubsverwaltung/blob/master/SECURITY.md) for more details and EOL dates.
 
 
 ## Help
@@ -18,9 +18,9 @@ See ["Supported Versions"](https://github.com/synyx/urlaubsverwaltung/blob/maste
 
 ### Migration Guides
 
-[v4.x → v5.x](https://github.com/synyx/urlaubsverwaltung/wiki/Urlaubsverwaltung-5.0-Migration-Guide) (preview)  
-[v3.x → v4.x](https://github.com/synyx/urlaubsverwaltung/wiki/Urlaubsverwaltung-4.0-Migration-Guide)  
-[v2.x → v3.x](https://github.com/synyx/urlaubsverwaltung/wiki/Urlaubsverwaltung-3.0-Migration-Guide)  
+[v4.x → v5.x](https://github.com/urlaubsverwaltung/urlaubsverwaltung/wiki/Urlaubsverwaltung-5.0-Migration-Guide) (preview)  
+[v3.x → v4.x](https://github.com/urlaubsverwaltung/urlaubsverwaltung/wiki/Urlaubsverwaltung-4.0-Migration-Guide)  
+[v2.x → v3.x](https://github.com/urlaubsverwaltung/urlaubsverwaltung/wiki/Urlaubsverwaltung-3.0-Migration-Guide)  
 
 ### Application Status
 
