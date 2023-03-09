@@ -11,7 +11,7 @@ The 'Urlaubsverwaltung' needs ***Java 17 or later and a PostgreSQL 15.x or later
 
 ## Important Announcement: MariaDB/MySQL
 
-Urlaubsverwaltung is designed to provide our users a secure and stable platform. To guarantee this, the choice of the database is important. We decided to only support PostfresSQL in future releases starting with 5.x. Therefore we will provide a longer security support for the 4.x version, so that there will be enough time to move to PostgresSQL. See the [migration guide from MariaDB to PostgreSQL](https://github.com/synyx/urlaubsverwaltung/wiki/Urlaubsverwaltung-5.0-Migration-Guide-To-PostgreSQL). Before you migrate your data. You need to upgrade to the latest version of 4.x.
+Urlaubsverwaltung is designed to provide our users a secure and stable platform. To guarantee this, the choice of the database is important. We decided to only support PostfresSQL in future releases starting with 5.x. Therefore we will provide a longer security support for the 4.x version, so that there will be enough time to move to PostgresSQL. See the [migration guide from MariaDB to PostgreSQL](https://github.com/urlaubsverwaltung/urlaubsverwaltung/wiki/Urlaubsverwaltung-5.0-Migration-Guide-To-PostgreSQL). Before you migrate your data. You need to upgrade to the latest version of 4.x.
 
 ## Deprecation's from Urlaubsverwaltung 4.x
 
