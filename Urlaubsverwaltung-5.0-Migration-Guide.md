@@ -17,15 +17,16 @@ Urlaubsverwaltung is designed to provide our users a secure and stable platform.
 
 Classes, methods and properties that were deprecated in Urlaubsverwaltung 4.x have been removed in this release. Please ensure that you aren’t calling deprecated apis before upgrading.
 
-* Removed stackdriver (io.micrometer:micrometer-registry-stackdriver) dependency
-* Removed old vacation overview api under `/api/vacationoverview`
+* Removed stackdriver (io.micrometer:micrometer-registry-stackdriver) dependency ([#1780](https://github.com/urlaubsverwaltung/urlaubsverwaltung/issues/1780))
+* Removed old vacation overview api under `/api/vacationoverview` ([#1622](https://github.com/urlaubsverwaltung/urlaubsverwaltung/pull/1622))
 * Removed password for local development. Just use an empty password.
-* Removed `uv.account.defaultVacationDays` property. Please set this in the UI under "settings".
-* Removed `uv.workingtime.defaultWorkingDays` property. Please set this in the UI under "settings".
-* Removed to build a `urlaubsverwaltung.war` file. Please use the docker images or the `urlaubsverwaltung.jar` file.
+* Removed `uv.account.defaultVacationDays` property. Please set this in the UI under "settings". ([#2352](https://github.com/urlaubsverwaltung/urlaubsverwaltung/issues/2352))
+* Removed `uv.workingtime.defaultWorkingDays` property. Please set this in the UI under "settings". ([#2348](https://github.com/urlaubsverwaltung/urlaubsverwaltung/issues/2348))
+* Removed to build a `urlaubsverwaltung.war` file. Please use the docker images or the `urlaubsverwaltung.jar` file. ([#3549](https://github.com/urlaubsverwaltung/urlaubsverwaltung/issues/3549))
 
 ## Configuration changes
 
 Change:
-* Default value of `uv.security.auth` changed from `development` to `oidc`
-
+* Default value of `uv.security.auth` changed from `development` to `oidc` ([#1659](https://github.com/urlaubsverwaltung/urlaubsverwaltung/issues/1659))
+* Default value of gravatar was changed to `false` for new installations. ([#4006](https://github.com/urlaubsverwaltung/urlaubsverwaltung/issues/4006))
+* Default value of months to apply vacation in advance was set to `18 months` for new installations. ([#3508](https://github.com/urlaubsverwaltung/urlaubsverwaltung/issues/3508))
