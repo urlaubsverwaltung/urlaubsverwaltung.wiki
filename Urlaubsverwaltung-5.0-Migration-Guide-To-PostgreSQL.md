@@ -27,6 +27,10 @@ see how to install pgloader on [pgloader.readthedocs.io](https://pgloader.readth
 Create the file `/tmp/pgloader-command` with the following content
 
 ```
+LOAD DATABASE
+    FROM mysql://${mariadb_username}:${mariadb_password}@localhost:${mariadb_port}/${database_name}
+    INTO pgsql://${pqsql_username}:${pgsql_password}@localhost:${pgsql_port}/${database_name}
+
 WITH data only
 
 MATERIALIZE VIEWS
@@ -37,7 +41,13 @@ EXCLUDING TABLE NAMES MATCHING 'DATABASECHANGELOG','DATABASECHANGELOGLOCK','depa
 
 ALTER TABLE NAMES MATCHING 'department_member_view' RENAME TO 'department_member'
 
-ALTER SCHEMA 'urlaubsverwaltung' RENAME TO 'public';
+ALTER SCHEMA 'urlaubsverwaltung' RENAME TO 'public'
+
+BEFORE LOAD DO
+  $$ truncate table public.vacation_type cascade; $$,
+  $$ truncate table public.sick_note_type cascade; $$,
+  $$ truncate table public.special_leave_settings cascade; $$,
+  $$ truncate table public.settings cascade; $$;
 ```
 
 Please replace everything in the `${...}` with your values.
