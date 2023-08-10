@@ -52,9 +52,10 @@ BEFORE LOAD DO
 
 Please replace everything in the `${...}` with your values.
 
-### Generate Schema in PostgreSQL
+### Generate Schema in PostgreSQL via Urlaubsverwaltung
 
-Update and configure the Urlaubsverwaltung 5.x to use the PostgreSQL and start the application for the first time. The database schema with its tables will be generated.
+Update and configure the Urlaubsverwaltung 5.x to be able to use PostgreSQL.  
+Start the Urlaubsverwaltung and it will create the database schema.
 
 ### Migrating data
 
