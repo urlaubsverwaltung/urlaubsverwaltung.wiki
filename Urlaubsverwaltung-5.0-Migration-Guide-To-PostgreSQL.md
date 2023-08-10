@@ -27,12 +27,17 @@ see how to install pgloader on [pgloader.readthedocs.io](https://pgloader.readth
 Create the file `/tmp/pgloader-command` with the following content
 
 ```
-LOAD DATABASE
-    FROM mysql://${mariadb_username}:${mariadb_password}@localhost:${mariadb_port}/${database_name}
-    INTO pgsql://${pqsql_username}:${pgsql_password}@localhost:${pgsql_port}/${database_name}
-  WITH data only
-  EXCLUDING TABLE NAMES MATCHING 'shedlock,SPRING_SESSION,SPRING_SESSION_ATTRIBUTES'
-  ALTER SCHEMA 'urlaubsverwaltung' RENAME TO 'public';
+WITH data only
+
+MATERIALIZE VIEWS
+  'department_member_view' AS $$ select department_id, members_id, accession_date from department_member; $$
+
+INCLUDING ONLY TABLE NAMES MATCHING ~/.*/
+EXCLUDING TABLE NAMES MATCHING 'DATABASECHANGELOG','DATABASECHANGELOGLOCK','department_member','shedlock','SPRING_SESSION','SPRING_SESSION_ATTRIBUTES'
+
+ALTER TABLE NAMES MATCHING 'department_member_view' RENAME TO 'department_member'
+
+ALTER SCHEMA 'urlaubsverwaltung' RENAME TO 'public';
 ```
 
 Please replace everything in the `${...}` with your values.
