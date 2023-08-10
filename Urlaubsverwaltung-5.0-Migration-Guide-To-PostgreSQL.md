@@ -47,7 +47,26 @@ BEFORE LOAD DO
   $$ truncate table public.vacation_type cascade; $$,
   $$ truncate table public.sick_note_type cascade; $$,
   $$ truncate table public.special_leave_settings cascade; $$,
-  $$ truncate table public.settings cascade; $$;
+  $$ truncate table public.settings cascade; $$
+
+AFTER LOAD DO
+  $$ SELECT setval('absence_mapping_id_seq', (SELECT MAX(id) FROM absence_mapping)); $$,
+  $$ SELECT setval('account_id_seq', (SELECT MAX(id) FROM account)); $$,
+  $$ SELECT setval('application_comment_id_seq', (SELECT MAX(id) FROM application_comment)); $$,
+  $$ SELECT setval('application_id_seq', (SELECT MAX(id) FROM application)); $$,
+  $$ SELECT setval('calendar_accessible_id_seq', (SELECT MAX(id) FROM calendar_accessible)); $$,
+  $$ SELECT setval('company_calendar_id_seq', (SELECT MAX(id) FROM company_calendar)); $$,
+  $$ SELECT setval('department_calendar_id_seq', (SELECT MAX(id) FROM department_calendar)); $$,
+  $$ SELECT setval('department_id_seq', (SELECT MAX(id) FROM department)); $$,
+  $$ SELECT setval('overtime_id_seq', (SELECT MAX(id) FROM overtime)); $$,
+  $$ SELECT setval('overtime_comment_id_seq', (SELECT MAX(id) FROM overtime_comment)); $$,
+  $$ SELECT setval('person_calendar_id_seq', (SELECT MAX(id) FROM person_calendar)); $$,
+  $$ SELECT setval('person_id_seq', (SELECT MAX(id) FROM person)); $$,
+  $$ SELECT setval('settings_id_seq', (SELECT MAX(id) FROM settings)); $$,
+  $$ SELECT setval('sick_note_id_seq', (SELECT MAX(id) FROM sick_note)); $$,
+  $$ SELECT setval('sick_note_comment_id_seq', (SELECT MAX(id) FROM sick_note_comment)); $$,
+  $$ SELECT setval('special_leave_settings_id_seq', (SELECT MAX(id) FROM special_leave_settings)); $$,
+  $$ SELECT setval('working_time_id_seq', (SELECT MAX(id) FROM working_time)); $$;
 ```
 
 Please replace everything in the `${...}` with your values.
