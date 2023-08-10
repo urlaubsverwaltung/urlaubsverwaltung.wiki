@@ -1,16 +1,15 @@
 # Migration Guide to PostgreSQL
 
-!!! This migration guide is work in progress !!!
-
-Support for MySQL/MariaDB will be starting from Urlaubsverwaltung 5.0 and upwards. Make sure you migrated to PostgreSQL before updating to 5.0
+Support for MySQL/MariaDB will be discontinued starting from Urlaubsverwaltung 5.0 (first Milestone) and upwards.
 
 **Proof of concept ahead** As the technical details may differ from system to system, this guide comes without any warranty.  
 Please proceed at your own risk. In doubt please refer to the documentation of the tools used.
 
 ## Preparation
 
-1. Stop Urlaubsverwaltung
-2. Create a backup of your instance.
+1. Upgrade your Urlaubsverwaltung installation at least to version [4.70.1](https://github.com/urlaubsverwaltung/urlaubsverwaltung/releases/tag/urlaubsverwaltung-4.70.1)
+2. Stop Urlaubsverwaltung
+3. Create a database backup of your instance.
 
 ## Install PostgreSQL
 
@@ -73,21 +72,25 @@ Please replace everything in the `${...}` with your values.
 
 ### Generate Schema in PostgreSQL via Urlaubsverwaltung
 
-Update and configure the Urlaubsverwaltung 5.x to be able to use PostgreSQL.  
-Start the Urlaubsverwaltung and it will create the database schema.
+1. Update at least to Urlaubsverwaltung 5.0.0-M1 (see [Migration Guide](https://github.com/urlaubsverwaltung/urlaubsverwaltung/wiki/Urlaubsverwaltung-5.0-Migration-Guide))
+2. Start the Urlaubsverwaltung
+    1. This will create the schema
+3. Stop the Urlaubsverwaltung
 
-### Migrating data
+### Migrating data from MariaDB into PostgreSQL
 
-if you want to check your configuration by running
+you can check your configuration by running:
 
 ```bash
 $ pgloader --dry-run /tmp/pgloader-command
 ```
 
-and if everything seems good you can migrate the data with
+and if everything seems good. You can migrate the data via
 
 ```bash
 $ pgloader --verbose /tmp/pgloader-command
 ```
 
-Now your data was moved from the MariaDB into the PostgreSQL. Have fun!
+Now your data was moved from the MariaDB instance into the PostgreSQL.
+
+Have fun!
