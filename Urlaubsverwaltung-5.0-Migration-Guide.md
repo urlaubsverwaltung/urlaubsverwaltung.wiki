@@ -36,3 +36,7 @@ Change:
 <a name="5.0m2"/>
 
 # 5.0.0 Milestone 2 Migration
+
+## No support for Internet Explorer
+
+We drop the support of the Internet Explorer, since JavaScript files are now integrated with `type=module`. Old browsers such as IE11 do not support this. You can see which browsers no longer support the feature at https://caniuse.com/es6-module.
