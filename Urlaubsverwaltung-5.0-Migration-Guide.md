@@ -1,9 +1,10 @@
 ##### Inhaltsverzeichnis  
 [5.0 Milestone 1 Migration](#5.0m1)  
+[5.0 Milestone 2 Migration](#5.0m2) 
 
 # Before you start
 
-The 'Urlaubsverwaltung' needs ***Java 17 or later and a PostgreSQL 15.x or later***
+The 'Urlaubsverwaltung' needs ***Java 21 or later and a PostgreSQL 15.x or later***
 
 <a name="5.0m1"/>
 
@@ -30,3 +31,8 @@ Change:
 * Default value of `uv.security.auth` changed from `development` to `oidc` ([#1659](https://github.com/urlaubsverwaltung/urlaubsverwaltung/issues/1659))
 * Default value of gravatar was changed to `false` for new installations. ([#4006](https://github.com/urlaubsverwaltung/urlaubsverwaltung/issues/4006))
 * Default value of months to apply vacation in advance was set to `18 months` for new installations. ([#3508](https://github.com/urlaubsverwaltung/urlaubsverwaltung/issues/3508))
+
+
+<a name="5.0m2"/>
+
+# 5.0.0 Milestone 2 Migration
