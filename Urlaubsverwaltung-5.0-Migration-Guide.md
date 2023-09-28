@@ -39,4 +39,4 @@ Change:
 
 ## No support for Internet Explorer
 
-We drop the support of the Internet Explorer, since JavaScript files are now integrated with `type=module`. Old browsers such as IE11 do not support this. You can see which browsers no longer support the feature at https://caniuse.com/es6-module.
+We stop supporting Internet Explorer because JavaScript files are now included with `type=module`. Old browsers like IE11 do not support this. You can see which browsers no longer support the function at https://caniuse.com/es6-module.
