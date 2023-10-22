@@ -1,7 +1,7 @@
 ##### Inhaltsverzeichnis  
 [5.0 Milestone 1 Migration](#5.0m1)  
-[5.0 Milestone 2 Migration](#5.0m2) 
-[5.0 Milestone 3 Migration](#5.0m3) 
+[5.0 Milestone 2 Migration](#5.0m2)  
+[5.0 Milestone 3 Migration](#5.0m3)  
 
 # Before you start
 
