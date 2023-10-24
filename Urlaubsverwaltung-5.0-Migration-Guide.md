@@ -62,10 +62,3 @@ Change:
 * Removed `uv.security.oidc.scopes=openid,profile,email`
 
 More information how to configure oidc the standard "spring boot way" can be found for [Spring Boot oAuth2/OIDC](https://docs.spring.io/spring-security/reference/servlet/oauth2/login/core.html#oauth2login-boot-property-mappings) and for the [Resource Servers via JWT](https://docs.spring.io/spring-security/reference/servlet/oauth2/resource-server/jwt.html)
-
-* Added `uv.security.oidc.user-mappings.identifier` with the default value 'sub'
-* Added `uv.security.oidc.user-mappings.email` with the default value 'email'
-* Added `uv.security.oidc.user-mappings.family-name` with the default value 'family_name'
-* Added `uv.security.oidc.user-mappings.given-name` with the default value 'given_name'
-
-to manipulate how a user will be persisted in the urlaubsverwaltung based on the information from the authorization server.
