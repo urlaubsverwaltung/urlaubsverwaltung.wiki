@@ -1,7 +1,8 @@
 ##### Inhaltsverzeichnis  
 [5.0 Milestone 1 Migration](#5.0m1)  
 [5.0 Milestone 2 Migration](#5.0m2)  
-[5.0 Milestone 3 Migration](#5.0m3)  
+[5.0 Milestone 3 Migration](#5.0m3)
+[5.0 Milestone 5 Migration](#5.0m5)  
 
 # Before you start
 
@@ -62,3 +63,130 @@ Change:
 * Removed `uv.security.oidc.scopes=openid,profile,email`
 
 More information how to configure oidc the standard "spring boot way" can be found for [Spring Boot oAuth2/OIDC](https://docs.spring.io/spring-security/reference/servlet/oauth2/login/core.html#oauth2login-boot-property-mappings) and for the [Resource Servers via JWT](https://docs.spring.io/spring-security/reference/servlet/oauth2/resource-server/jwt.html)
+
+<a name="5.0m5"/>
+
+# 5.0.0 Milestone 5 Migration
+
+## Breaking Changes
+
+### Availability API
+
+The Urlaubsverwaltung is an absence management system. So we decided to remove the availability API, which is the opposite. If you want to calculate the availability of a person, then use the absence API and invert it e.g..
+
+
+### Absence API
+
+The absence API was completely changed and returns the following information
+
+* absence type: provides the type of the absence e.g. VACATION, SICK_NOTE, NO_WORKDAY or PUBLIC_HOLIDAY
+* category: provides the category ,could also be seen as the absence account, the value depends on the absence type and couldbe HOLIDAY or SICK_NOTE_CHILD e.g.
+* absent: provides the length of the absence as name, e.g. FULL, MORNING, NOON
+* absenceNumeric: is numeric representation of FULL, MORNING and NOON and will be a 1 or 0,5
+* id: provides the id of the absence and is together with the absence type the identifier of this object. In the future we plan to provide links to the vacation or sick note API.
+
+```json
+{
+  "absences": [
+    {
+      "date": "2023-11-14",
+      "absenceType": "VACATION",
+      "id": 30,
+      "status": "WAITING",
+      "absent": "FULL",
+      "absentNumeric": 1,
+      "category": "OVERTIME",
+      "typeId": 9954,
+      "links": []
+    },
+    {
+      "date": "2023-11-03",
+      "absenceType": "VACATION",
+      "id": 40,
+      "status": "WAITING",
+      "absent": "FULL",
+      "absentNumeric": 1,
+      "category": "HOLIDAY",
+      "typeId": 9951,
+      "links": []
+    },
+    {
+      "date": "2023-11-02",
+      "absenceType": "VACATION",
+      "id": 41,
+      "status": "ALLOWED",
+      "absent": "FULL",
+      "absentNumeric": 1,
+      "category": "HOLIDAY",
+      "typeId": 9951,
+      "links": []
+    },
+    {
+      "date": "2023-10-18",
+      "absenceType": "SICK_NOTE",
+      "id": 8,
+      "status": "ACTIVE",
+      "absent": "FULL",
+      "absentNumeric": 1,
+      "category": "SICK_NOTE",
+      "typeId": 1000,
+      "links": []
+    },
+    {
+      "date": "2023-10-19",
+      "absenceType": "SICK_NOTE",
+      "id": 8,
+      "status": "ACTIVE",
+      "absent": "FULL",
+      "absentNumeric": 1,
+      "category": "SICK_NOTE",
+      "typeId": 1000,
+      "links": []
+    },
+    {
+      "date": "2023-10-05",
+      "absenceType": "SICK_NOTE",
+      "id": 9,
+      "status": "ACTIVE",
+      "absent": "FULL",
+      "absentNumeric": 1,
+      "category": "SICK_NOTE_CHILD",
+      "typeId": 2000,
+      "links": []
+    },
+    {
+      "date": "2023-10-06",
+      "absenceType": "SICK_NOTE",
+      "id": 9,
+      "status": "ACTIVE",
+      "absent": "FULL",
+      "absentNumeric": 1,
+      "category": "SICK_NOTE_CHILD",
+      "typeId": 2000,
+      "links": []
+    },
+    {
+      "date": "2023-04-08",
+      "absenceType": "NO_WORKDAY",
+      "id": null,
+      "status": "ACTIVE",
+      "absent": "FULL",
+      "absentNumeric": 1,
+      "category": null,
+      "typeId": null,
+      "links": []
+    },
+    {
+      "date": "2023-04-07",
+      "absenceType": "PUBLIC_HOLIDAY",
+      "id": null,
+      "status": "ACTIVE",
+      "absent": "FULL",
+      "absentNumeric": 1,
+      "category": null,
+      "typeId": null,
+      "links": []
+    },
+  ]
+}
+```
