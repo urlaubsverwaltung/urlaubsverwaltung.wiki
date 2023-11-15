@@ -1,7 +1,8 @@
 ##### Inhaltsverzeichnis  
 [5.0 Milestone 1 Migration](#5.0m1)  
 [5.0 Milestone 2 Migration](#5.0m2)  
-[5.0 Milestone 3 Migration](#5.0m3)  
+[5.0 Milestone 3 Migration](#5.0m3)    
+[5.0 Milestone 4 Migration](#5.0m4)  
 [5.0 Milestone 5 Migration](#5.0m5)  
 
 # Before you start
@@ -63,6 +64,14 @@ Change:
 * Removed `uv.security.oidc.scopes=openid,profile,email`
 
 More information how to configure oidc the standard "spring boot way" can be found for [Spring Boot oAuth2/OIDC](https://docs.spring.io/spring-security/reference/servlet/oauth2/login/core.html#oauth2login-boot-property-mappings) and for the [Resource Servers via JWT](https://docs.spring.io/spring-security/reference/servlet/oauth2/resource-server/jwt.html)
+
+
+<a name="5.0m4"/>
+
+# 5.0.0 Milestone 4 Migration
+
+No breaking changes
+
 
 <a name="5.0m5"/>
 
