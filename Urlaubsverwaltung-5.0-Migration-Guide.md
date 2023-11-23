@@ -222,5 +222,6 @@ and also returns all active, see above, status, if not filtered, instead of only
 ## Configuration changes
 
 Change:
-* Replaced `uv.mail.sender*` with `uv.mail.from*`
+* Replaced `uv.mail.sender` with `uv.mail.from`
+* Replaced `uv.mail.sender-display-name` with `uv.mail.from-display-name`
 
