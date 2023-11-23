@@ -4,6 +4,7 @@
 [5.0 Milestone 3 Migration](#5.0m3)    
 [5.0 Milestone 4 Migration](#5.0m4)  
 [5.0 Milestone 5 Migration](#5.0m5)  
+[5.0 Milestone 6 Migration](#5.0m6)  
 
 # Before you start
 
@@ -199,3 +200,27 @@ The absence API was completely changed and returns the following information
   ]
 }
 ```
+
+<a name="5.0m6"/>
+
+# 5.0.0 Milestone 6 Migration
+
+## Breaking Changes
+
+## Vacation API
+
+The vacation API has been changed to consume the "status" of an vacation.
+
+The default is:
+* waiting
+* temporary_allowed
+* allowed
+* allowed_cancellation_requested
+
+and also returns all active, see above, status, if not filtered, instead of only 'allowed' and 'allowed_cancellation_requested' 
+
+## Configuration changes
+
+Change:
+* Replaced `uv.mail.sender*` with `uv.mail.from*`
+
