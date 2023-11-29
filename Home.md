@@ -6,8 +6,8 @@ see [urlaubsverwaltung](https://github.com/urlaubsverwaltung/urlaubsverwaltung#u
 
 ## Supported Version
 
-The Urlaubsverwaltung version on the master branch is in actively development.  
-See ["Supported Versions"](https://github.com/urlaubsverwaltung/urlaubsverwaltung/blob/master/SECURITY.md) for more details and EOL dates.
+The Urlaubsverwaltung version on the main branch is in actively development.  
+See ["Supported Versions"](https://github.com/urlaubsverwaltung/urlaubsverwaltung/blob/main/SECURITY.md) for more details and EOL dates.
 
 
 ## Help
