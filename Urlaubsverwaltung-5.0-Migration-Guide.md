@@ -5,6 +5,7 @@
 [5.0 Milestone 4 Migration](#5.0m4)  
 [5.0 Milestone 5 Migration](#5.0m5)  
 [5.0 Milestone 6 Migration](#5.0m6)  
+[5.0 RC 1 Migration](#5.0rc1)  
 
 # Before you start
 
@@ -225,3 +226,15 @@ Change:
 * Replaced `uv.mail.sender` with `uv.mail.from`
 * Replaced `uv.mail.sender-display-name` with `uv.mail.from-display-name`
 
+
+
+<a name="5.0rc1"/>
+
+# 5.0.0 RC 1 Migration
+
+## Breaking Changes
+
+## Configuration changes
+
+Change:
+* Removed `uv.mail.administrator` and errors will now be logged instead of sending a mail with the error
