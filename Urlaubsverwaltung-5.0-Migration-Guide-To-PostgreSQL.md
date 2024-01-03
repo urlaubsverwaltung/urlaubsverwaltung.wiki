@@ -76,7 +76,7 @@ Please replace everything in the `${...}` with your values.
 
 ### Generate Schema in PostgreSQL via Urlaubsverwaltung
 
-1. Update at least to Urlaubsverwaltung 5.0.0 (see [Migration Guide](https://github.com/urlaubsverwaltung/urlaubsverwaltung/wiki/Urlaubsverwaltung-5.0-Migration-Guide))
+1. Update at least to [Urlaubsverwaltung 5.0.0](https://github.com/urlaubsverwaltung/urlaubsverwaltung/releases/tag/urlaubsverwaltung-5.0.0) (see [Migration Guide](https://github.com/urlaubsverwaltung/urlaubsverwaltung/wiki/Urlaubsverwaltung-5.0-Migration-Guide))
 2. Start the Urlaubsverwaltung
     1. This will create the schema
 3. Stop the Urlaubsverwaltung
