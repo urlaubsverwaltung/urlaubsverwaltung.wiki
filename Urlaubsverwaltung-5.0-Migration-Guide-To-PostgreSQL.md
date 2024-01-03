@@ -1,9 +1,13 @@
 # Migration Guide to PostgreSQL
 
-Support for MySQL/MariaDB will be discontinued starting from Urlaubsverwaltung 5.0 (first Milestone) and upwards.
+Support for MySQL/MariaDB will be discontinued starting from Urlaubsverwaltung 5.0.0.
 
 **Proof of concept ahead** As the technical details may differ from system to system, this guide comes without any warranty.  
 Please proceed at your own risk. In doubt please refer to the documentation of the tools used.
+
+**Hint** This script can be used to migrate data from 4.72.1 to 5.0.0 (other versions will not be supported).  
+After you migrated the data into the PostgreSQL that is used by a Urlaubsverwaltung 5.0.0  
+you can just upgrade the Urlaubsverwaltung to a newer version and the schema migrations will be done via Liquibase. 
 
 ## Preparation
 
