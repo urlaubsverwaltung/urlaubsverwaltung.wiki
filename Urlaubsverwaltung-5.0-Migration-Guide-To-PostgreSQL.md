@@ -37,9 +37,7 @@ LOAD DATABASE
 WITH data only
 
 MATERIALIZE VIEWS
-  'department_member_view' AS $$ select department_id, members_id, accession_date from department_member; $$
-
-MATERIALIZE VIEWS
+  'department_member_view' AS $$ select department_id, members_id, accession_date from department_member; $$,
   'settings_view' AS $$ select id, default_vacation_days, do_remaining_vacation_days_expire_globally, maximum_annual_vacation_days, allow_half_days, days_before_remind_for_upcoming_applications, days_before_remind_for_upcoming_holiday_replacement, days_before_remind_for_waiting_applications, maximum_months_to_apply_for_leave_in_advance, maximum_months_to_apply_for_leave_afterwards, remind_for_upcoming_applications, remind_for_upcoming_holiday_replacement, remind_for_waiting_applications, overtime_maximum, overtime_minimum, overtime_minimum_reduction, overtime_active, overtime_reduction_without_application_active, overtime_write_privileged_only, days_before_end_of_sick_pay_notification, maximum_sick_pay_days, timezoneid, work_day_begin_hour, work_day_end_hour, federal_state, friday, monday, saturday, sunday, thursday, tuesday, wednesday, working_duration_for_christmas_eve, working_duration_for_new_years_eve, gravatar_enabled from settings; $$
 
 INCLUDING ONLY TABLE NAMES MATCHING ~/.*/
