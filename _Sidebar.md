@@ -4,7 +4,7 @@
 
 ## Help
 
-[urlaubsverwaltung.cloud/hilfe](https://urlaubsverwaltung.cloud/hilfe/)
+[urlaubsverwaltung.cloud/hilfe](https://focus-shift.de/hilfe/)
 
 ## Migration Guide
 
